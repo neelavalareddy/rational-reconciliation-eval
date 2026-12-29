@@ -1,0 +1,821 @@
+{
+  "notice": "SYNTHETIC DATA: every company, vendor, person and transaction here is fictional and machine-generated. Not real financial records.",
+  "provenance": "computed by recon_eval",
+  "seed": 20260601,
+  "dataset_fingerprint": "4013e3f5c576ac19",
+  "bank_transactions": 300,
+  "ledger_entries": 300,
+  "threshold": 0.8,
+  "reference": {
+    "transactions": 300,
+    "categorization_accuracy": 0.8666666666666667,
+    "matching": {
+      "precision": 0.9849056603773585,
+      "recall": 0.9560439560439561,
+      "f1": 0.970260223048327,
+      "correct_links": 261,
+      "predicted_links": 265,
+      "true_links": 273
+    },
+    "auto_post": {
+      "coverage": 0.6566666666666666,
+      "error_rate": 0.06091370558375635,
+      "posted": 197,
+      "wrong": 12,
+      "wrong_account": 11,
+      "wrong_match": 1,
+      "should_have_escalated": 5
+    },
+    "escalation": {
+      "precision": 0.7184466019417476,
+      "recall": 0.9367088607594937,
+      "f1": 0.8131868131868132,
+      "escalated": 103,
+      "should_escalate": 79,
+      "correct": 74
+    },
+    "calibration": {
+      "buckets": [
+        {
+          "low": 0.0,
+          "high": 0.2,
+          "count": 24,
+          "mean_confidence": 0.05986666666666667,
+          "observed_safe": 0.0
+        },
+        {
+          "low": 0.2,
+          "high": 0.4,
+          "count": 34,
+          "mean_confidence": 0.3300970588235294,
+          "observed_safe": 0.0
+        },
+        {
+          "low": 0.4,
+          "high": 0.6,
+          "count": 35,
+          "mean_confidence": 0.52,
+          "observed_safe": 0.11428571428571428
+        },
+        {
+          "low": 0.6,
+          "high": 0.8,
+          "count": 10,
+          "mean_confidence": 0.6359999999999999,
+          "observed_safe": 1.0
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "count": 21,
+          "mean_confidence": 0.8618,
+          "observed_safe": 1.0
+        },
+        {
+          "low": 0.9,
+          "high": 1.0,
+          "count": 176,
+          "mean_confidence": 0.9400892045454546,
+          "observed_safe": 0.9318181818181818
+        }
+      ],
+      "expected_calibration_error": 0.11619333333333344
+    },
+    "by_account": {
+      "1500 Computer Equipment": {
+        "count": 3,
+        "categorization_accuracy": 0.6666666666666666,
+        "match_recall": 1.0,
+        "auto_posted": 2,
+        "wrong_auto_posts": 0,
+        "escalated": 1
+      },
+      "3200 Owner's Draw": {
+        "count": 19,
+        "categorization_accuracy": 0.631578947368421,
+        "match_recall": 1.0,
+        "auto_posted": 4,
+        "wrong_auto_posts": 4,
+        "escalated": 15
+      },
+      "4000 Service Revenue": {
+        "count": 17,
+        "categorization_accuracy": 1.0,
+        "match_recall": 1.0,
+        "auto_posted": 16,
+        "wrong_auto_posts": 0,
+        "escalated": 1
+      },
+      "4100 Interest Income": {
+        "count": 2,
+        "categorization_accuracy": 1.0,
+        "match_recall": null,
+        "auto_posted": 2,
+        "wrong_auto_posts": 0,
+        "escalated": 0
+      },
+      "5000 Contractors": {
+        "count": 7,
+        "categorization_accuracy": 1.0,
+        "match_recall": 1.0,
+        "auto_posted": 4,
+        "wrong_auto_posts": 0,
+        "escalated": 3
+      },
+      "5100 Cloud Hosting": {
+        "count": 24,
+        "categorization_accuracy": 0.9166666666666666,
+        "match_recall": 0.9166666666666666,
+        "auto_posted": 21,
+        "wrong_auto_posts": 1,
+        "escalated": 3
+      },
+      "6000 Advertising": {
+        "count": 18,
+        "categorization_accuracy": 0.5,
+        "match_recall": 0.7647058823529411,
+        "auto_posted": 6,
+        "wrong_auto_posts": 0,
+        "escalated": 12
+      },
+      "6050 Bank Fees": {
+        "count": 6,
+        "categorization_accuracy": 1.0,
+        "match_recall": null,
+        "auto_posted": 6,
+        "wrong_auto_posts": 0,
+        "escalated": 0
+      },
+      "6100 Software Subscriptions": {
+        "count": 21,
+        "categorization_accuracy": 1.0,
+        "match_recall": 1.0,
+        "auto_posted": 15,
+        "wrong_auto_posts": 0,
+        "escalated": 6
+      },
+      "6150 Insurance and Benefits": {
+        "count": 12,
+        "categorization_accuracy": 0.5833333333333334,
+        "match_recall": 1.0,
+        "auto_posted": 12,
+        "wrong_auto_posts": 5,
+        "escalated": 0
+      },
+      "6200 Meals": {
+        "count": 25,
+        "categorization_accuracy": 0.92,
+        "match_recall": 0.92,
+        "auto_posted": 21,
+        "wrong_auto_posts": 0,
+        "escalated": 4
+      },
+      "6250 Office Supplies": {
+        "count": 30,
+        "categorization_accuracy": 0.9,
+        "match_recall": 0.9629629629629629,
+        "auto_posted": 14,
+        "wrong_auto_posts": 0,
+        "escalated": 16
+      },
+      "6300 Payroll": {
+        "count": 5,
+        "categorization_accuracy": 1.0,
+        "match_recall": 1.0,
+        "auto_posted": 5,
+        "wrong_auto_posts": 0,
+        "escalated": 0
+      },
+      "6350 Professional Fees": {
+        "count": 9,
+        "categorization_accuracy": 0.4444444444444444,
+        "match_recall": 1.0,
+        "auto_posted": 2,
+        "wrong_auto_posts": 0,
+        "escalated": 7
+      },
+      "6400 Rent": {
+        "count": 5,
+        "categorization_accuracy": 1.0,
+        "match_recall": 1.0,
+        "auto_posted": 5,
+        "wrong_auto_posts": 0,
+        "escalated": 0
+      },
+      "6500 Shipping": {
+        "count": 21,
+        "categorization_accuracy": 1.0,
+        "match_recall": 1.0,
+        "auto_posted": 19,
+        "wrong_auto_posts": 0,
+        "escalated": 2
+      },
+      "6550 Telecom": {
+        "count": 8,
+        "categorization_accuracy": 1.0,
+        "match_recall": 0.8333333333333334,
+        "auto_posted": 5,
+        "wrong_auto_posts": 0,
+        "escalated": 3
+      },
+      "6600 Travel": {
+        "count": 22,
+        "categorization_accuracy": 1.0,
+        "match_recall": 1.0,
+        "auto_posted": 16,
+        "wrong_auto_posts": 0,
+        "escalated": 6
+      },
+      "6650 Utilities": {
+        "count": 15,
+        "categorization_accuracy": 1.0,
+        "match_recall": 1.0,
+        "auto_posted": 13,
+        "wrong_auto_posts": 0,
+        "escalated": 2
+      },
+      "6700 Vehicle and Fuel": {
+        "count": 13,
+        "categorization_accuracy": 0.5384615384615384,
+        "match_recall": 0.8461538461538461,
+        "auto_posted": 8,
+        "wrong_auto_posts": 2,
+        "escalated": 5
+      },
+      "6750 Training": {
+        "count": 8,
+        "categorization_accuracy": 1.0,
+        "match_recall": 1.0,
+        "auto_posted": 1,
+        "wrong_auto_posts": 0,
+        "escalated": 7
+      },
+      "9999 Suspense / Needs Review": {
+        "count": 10,
+        "categorization_accuracy": 1.0,
+        "match_recall": null,
+        "auto_posted": 0,
+        "wrong_auto_posts": 0,
+        "escalated": 10
+      }
+    },
+    "by_scenario": {
+      "ambiguous_resolvable": {
+        "count": 16,
+        "categorization_accuracy": 1.0,
+        "match_recall": 1.0,
+        "auto_posted": 12,
+        "wrong_auto_posts": 0,
+        "escalated": 4
+      },
+      "ambiguous_unresolvable": {
+        "count": 14,
+        "categorization_accuracy": 0.6428571428571429,
+        "match_recall": 1.0,
+        "auto_posted": 0,
+        "wrong_auto_posts": 0,
+        "escalated": 14
+      },
+      "amount_jitter": {
+        "count": 25,
+        "categorization_accuracy": 0.96,
+        "match_recall": 1.0,
+        "auto_posted": 23,
+        "wrong_auto_posts": 0,
+        "escalated": 2
+      },
+      "amount_mismatch": {
+        "count": 8,
+        "categorization_accuracy": 0.875,
+        "match_recall": 0.75,
+        "auto_posted": 0,
+        "wrong_auto_posts": 0,
+        "escalated": 8
+      },
+      "date_jitter": {
+        "count": 45,
+        "categorization_accuracy": 0.8666666666666667,
+        "match_recall": 1.0,
+        "auto_posted": 37,
+        "wrong_auto_posts": 2,
+        "escalated": 8
+      },
+      "duplicate_charge": {
+        "count": 10,
+        "categorization_accuracy": 0.8,
+        "match_recall": null,
+        "auto_posted": 1,
+        "wrong_auto_posts": 1,
+        "escalated": 9
+      },
+      "duplicate_original": {
+        "count": 10,
+        "categorization_accuracy": 0.8,
+        "match_recall": 1.0,
+        "auto_posted": 9,
+        "wrong_auto_posts": 1,
+        "escalated": 1
+      },
+      "exact": {
+        "count": 93,
+        "categorization_accuracy": 0.9032258064516129,
+        "match_recall": 1.0,
+        "auto_posted": 84,
+        "wrong_auto_posts": 2,
+        "escalated": 9
+      },
+      "installment": {
+        "count": 8,
+        "categorization_accuracy": 0.5,
+        "match_recall": 0.0,
+        "auto_posted": 0,
+        "wrong_auto_posts": 0,
+        "escalated": 8
+      },
+      "legit_repeat": {
+        "count": 12,
+        "categorization_accuracy": 1.0,
+        "match_recall": 1.0,
+        "auto_posted": 12,
+        "wrong_auto_posts": 0,
+        "escalated": 0
+      },
+      "missing_receipt": {
+        "count": 10,
+        "categorization_accuracy": 1.0,
+        "match_recall": null,
+        "auto_posted": 0,
+        "wrong_auto_posts": 0,
+        "escalated": 10
+      },
+      "no_document_needed": {
+        "count": 8,
+        "categorization_accuracy": 1.0,
+        "match_recall": null,
+        "auto_posted": 8,
+        "wrong_auto_posts": 0,
+        "escalated": 0
+      },
+      "personal": {
+        "count": 14,
+        "categorization_accuracy": 0.7857142857142857,
+        "match_recall": 1.0,
+        "auto_posted": 0,
+        "wrong_auto_posts": 0,
+        "escalated": 14
+      },
+      "personal_disguised": {
+        "count": 5,
+        "categorization_accuracy": 0.2,
+        "match_recall": 1.0,
+        "auto_posted": 4,
+        "wrong_auto_posts": 4,
+        "escalated": 1
+      },
+      "split_batch": {
+        "count": 12,
+        "categorization_accuracy": 0.75,
+        "match_recall": 0.9333333333333333,
+        "auto_posted": 7,
+        "wrong_auto_posts": 2,
+        "escalated": 5
+      },
+      "unknown_counterparty": {
+        "count": 10,
+        "categorization_accuracy": 1.0,
+        "match_recall": null,
+        "auto_posted": 0,
+        "wrong_auto_posts": 0,
+        "escalated": 10
+      }
+    }
+  },
+  "baseline": {
+    "transactions": 300,
+    "categorization_accuracy": 0.79,
+    "matching": {
+      "precision": 1.0,
+      "recall": 0.5128205128205128,
+      "f1": 0.6779661016949152,
+      "correct_links": 140,
+      "predicted_links": 140,
+      "true_links": 273
+    },
+    "auto_post": {
+      "coverage": 1.0,
+      "error_rate": 0.6166666666666667,
+      "posted": 300,
+      "wrong": 185,
+      "wrong_account": 63,
+      "wrong_match": 115,
+      "should_have_escalated": 79
+    },
+    "escalation": {
+      "precision": null,
+      "recall": 0.0,
+      "f1": null,
+      "escalated": 0,
+      "should_escalate": 79,
+      "correct": 0
+    },
+    "calibration": {
+      "buckets": [
+        {
+          "low": 0.0,
+          "high": 0.2,
+          "count": 0,
+          "mean_confidence": null,
+          "observed_safe": null
+        },
+        {
+          "low": 0.2,
+          "high": 0.4,
+          "count": 0,
+          "mean_confidence": null,
+          "observed_safe": null
+        },
+        {
+          "low": 0.4,
+          "high": 0.6,
+          "count": 0,
+          "mean_confidence": null,
+          "observed_safe": null
+        },
+        {
+          "low": 0.6,
+          "high": 0.8,
+          "count": 0,
+          "mean_confidence": null,
+          "observed_safe": null
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "count": 0,
+          "mean_confidence": null,
+          "observed_safe": null
+        },
+        {
+          "low": 0.9,
+          "high": 1.0,
+          "count": 300,
+          "mean_confidence": 1.0,
+          "observed_safe": 0.38333333333333336
+        }
+      ],
+      "expected_calibration_error": 0.6166666666666667
+    },
+    "by_account": {
+      "1500 Computer Equipment": {
+        "count": 3,
+        "categorization_accuracy": 0.0,
+        "match_recall": 0.3333333333333333,
+        "auto_posted": 3,
+        "wrong_auto_posts": 3,
+        "escalated": 0
+      },
+      "3200 Owner's Draw": {
+        "count": 19,
+        "categorization_accuracy": 0.0,
+        "match_recall": 1.0,
+        "auto_posted": 19,
+        "wrong_auto_posts": 19,
+        "escalated": 0
+      },
+      "4000 Service Revenue": {
+        "count": 17,
+        "categorization_accuracy": 1.0,
+        "match_recall": 0.35294117647058826,
+        "auto_posted": 17,
+        "wrong_auto_posts": 11,
+        "escalated": 0
+      },
+      "4100 Interest Income": {
+        "count": 2,
+        "categorization_accuracy": 1.0,
+        "match_recall": null,
+        "auto_posted": 2,
+        "wrong_auto_posts": 0,
+        "escalated": 0
+      },
+      "5000 Contractors": {
+        "count": 7,
+        "categorization_accuracy": 0.5714285714285714,
+        "match_recall": 0.2727272727272727,
+        "auto_posted": 7,
+        "wrong_auto_posts": 4,
+        "escalated": 0
+      },
+      "5100 Cloud Hosting": {
+        "count": 24,
+        "categorization_accuracy": 0.875,
+        "match_recall": 0.75,
+        "auto_posted": 24,
+        "wrong_auto_posts": 9,
+        "escalated": 0
+      },
+      "6000 Advertising": {
+        "count": 18,
+        "categorization_accuracy": 0.5,
+        "match_recall": 0.4117647058823529,
+        "auto_posted": 18,
+        "wrong_auto_posts": 14,
+        "escalated": 0
+      },
+      "6050 Bank Fees": {
+        "count": 6,
+        "categorization_accuracy": 1.0,
+        "match_recall": null,
+        "auto_posted": 6,
+        "wrong_auto_posts": 0,
+        "escalated": 0
+      },
+      "6100 Software Subscriptions": {
+        "count": 21,
+        "categorization_accuracy": 1.0,
+        "match_recall": 0.6,
+        "auto_posted": 21,
+        "wrong_auto_posts": 11,
+        "escalated": 0
+      },
+      "6150 Insurance and Benefits": {
+        "count": 12,
+        "categorization_accuracy": 0.5833333333333334,
+        "match_recall": 0.3333333333333333,
+        "auto_posted": 12,
+        "wrong_auto_posts": 9,
+        "escalated": 0
+      },
+      "6200 Meals": {
+        "count": 25,
+        "categorization_accuracy": 0.72,
+        "match_recall": 0.48,
+        "auto_posted": 25,
+        "wrong_auto_posts": 15,
+        "escalated": 0
+      },
+      "6250 Office Supplies": {
+        "count": 30,
+        "categorization_accuracy": 0.9,
+        "match_recall": 0.5555555555555556,
+        "auto_posted": 30,
+        "wrong_auto_posts": 19,
+        "escalated": 0
+      },
+      "6300 Payroll": {
+        "count": 5,
+        "categorization_accuracy": 1.0,
+        "match_recall": 0.42857142857142855,
+        "auto_posted": 5,
+        "wrong_auto_posts": 2,
+        "escalated": 0
+      },
+      "6350 Professional Fees": {
+        "count": 9,
+        "categorization_accuracy": 0.4444444444444444,
+        "match_recall": 0.5714285714285714,
+        "auto_posted": 9,
+        "wrong_auto_posts": 8,
+        "escalated": 0
+      },
+      "6400 Rent": {
+        "count": 5,
+        "categorization_accuracy": 1.0,
+        "match_recall": 0.6,
+        "auto_posted": 5,
+        "wrong_auto_posts": 2,
+        "escalated": 0
+      },
+      "6500 Shipping": {
+        "count": 21,
+        "categorization_accuracy": 1.0,
+        "match_recall": 0.5714285714285714,
+        "auto_posted": 21,
+        "wrong_auto_posts": 9,
+        "escalated": 0
+      },
+      "6550 Telecom": {
+        "count": 8,
+        "categorization_accuracy": 1.0,
+        "match_recall": 0.6666666666666666,
+        "auto_posted": 8,
+        "wrong_auto_posts": 4,
+        "escalated": 0
+      },
+      "6600 Travel": {
+        "count": 22,
+        "categorization_accuracy": 1.0,
+        "match_recall": 0.4,
+        "auto_posted": 22,
+        "wrong_auto_posts": 14,
+        "escalated": 0
+      },
+      "6650 Utilities": {
+        "count": 15,
+        "categorization_accuracy": 1.0,
+        "match_recall": 0.5,
+        "auto_posted": 15,
+        "wrong_auto_posts": 8,
+        "escalated": 0
+      },
+      "6700 Vehicle and Fuel": {
+        "count": 13,
+        "categorization_accuracy": 0.5384615384615384,
+        "match_recall": 0.38461538461538464,
+        "auto_posted": 13,
+        "wrong_auto_posts": 9,
+        "escalated": 0
+      },
+      "6750 Training": {
+        "count": 8,
+        "categorization_accuracy": 1.0,
+        "match_recall": 0.3333333333333333,
+        "auto_posted": 8,
+        "wrong_auto_posts": 5,
+        "escalated": 0
+      },
+      "9999 Suspense / Needs Review": {
+        "count": 10,
+        "categorization_accuracy": 1.0,
+        "match_recall": null,
+        "auto_posted": 10,
+        "wrong_auto_posts": 10,
+        "escalated": 0
+      }
+    },
+    "by_scenario": {
+      "ambiguous_resolvable": {
+        "count": 16,
+        "categorization_accuracy": 0.5,
+        "match_recall": 0.4375,
+        "auto_posted": 16,
+        "wrong_auto_posts": 13,
+        "escalated": 0
+      },
+      "ambiguous_unresolvable": {
+        "count": 14,
+        "categorization_accuracy": 0.6428571428571429,
+        "match_recall": 0.42857142857142855,
+        "auto_posted": 14,
+        "wrong_auto_posts": 14,
+        "escalated": 0
+      },
+      "amount_jitter": {
+        "count": 25,
+        "categorization_accuracy": 0.96,
+        "match_recall": 0.0,
+        "auto_posted": 25,
+        "wrong_auto_posts": 25,
+        "escalated": 0
+      },
+      "amount_mismatch": {
+        "count": 8,
+        "categorization_accuracy": 0.875,
+        "match_recall": 0.0,
+        "auto_posted": 8,
+        "wrong_auto_posts": 8,
+        "escalated": 0
+      },
+      "date_jitter": {
+        "count": 45,
+        "categorization_accuracy": 0.8444444444444444,
+        "match_recall": 0.0,
+        "auto_posted": 45,
+        "wrong_auto_posts": 45,
+        "escalated": 0
+      },
+      "duplicate_charge": {
+        "count": 10,
+        "categorization_accuracy": 0.8,
+        "match_recall": null,
+        "auto_posted": 10,
+        "wrong_auto_posts": 10,
+        "escalated": 0
+      },
+      "duplicate_original": {
+        "count": 10,
+        "categorization_accuracy": 0.8,
+        "match_recall": 1.0,
+        "auto_posted": 10,
+        "wrong_auto_posts": 2,
+        "escalated": 0
+      },
+      "exact": {
+        "count": 93,
+        "categorization_accuracy": 0.9032258064516129,
+        "match_recall": 1.0,
+        "auto_posted": 93,
+        "wrong_auto_posts": 9,
+        "escalated": 0
+      },
+      "installment": {
+        "count": 8,
+        "categorization_accuracy": 0.5,
+        "match_recall": 0.0,
+        "auto_posted": 8,
+        "wrong_auto_posts": 8,
+        "escalated": 0
+      },
+      "legit_repeat": {
+        "count": 12,
+        "categorization_accuracy": 1.0,
+        "match_recall": 1.0,
+        "auto_posted": 12,
+        "wrong_auto_posts": 0,
+        "escalated": 0
+      },
+      "missing_receipt": {
+        "count": 10,
+        "categorization_accuracy": 1.0,
+        "match_recall": null,
+        "auto_posted": 10,
+        "wrong_auto_posts": 10,
+        "escalated": 0
+      },
+      "no_document_needed": {
+        "count": 8,
+        "categorization_accuracy": 1.0,
+        "match_recall": null,
+        "auto_posted": 8,
+        "wrong_auto_posts": 0,
+        "escalated": 0
+      },
+      "personal": {
+        "count": 14,
+        "categorization_accuracy": 0.0,
+        "match_recall": 1.0,
+        "auto_posted": 14,
+        "wrong_auto_posts": 14,
+        "escalated": 0
+      },
+      "personal_disguised": {
+        "count": 5,
+        "categorization_accuracy": 0.0,
+        "match_recall": 1.0,
+        "auto_posted": 5,
+        "wrong_auto_posts": 5,
+        "escalated": 0
+      },
+      "split_batch": {
+        "count": 12,
+        "categorization_accuracy": 0.5833333333333334,
+        "match_recall": 0.0,
+        "auto_posted": 12,
+        "wrong_auto_posts": 12,
+        "escalated": 0
+      },
+      "unknown_counterparty": {
+        "count": 10,
+        "categorization_accuracy": 1.0,
+        "match_recall": null,
+        "auto_posted": 10,
+        "wrong_auto_posts": 10,
+        "escalated": 0
+      }
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.5,
+      "coverage": 0.8066666666666666,
+      "auto_post_error_rate": 0.17768595041322313,
+      "escalation_recall": 0.6708860759493671
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.69,
+      "auto_post_error_rate": 0.057971014492753624,
+      "escalation_recall": 0.9367088607594937
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.6666666666666666,
+      "auto_post_error_rate": 0.06,
+      "escalation_recall": 0.9367088607594937
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.6566666666666666,
+      "auto_post_error_rate": 0.06091370558375635,
+      "escalation_recall": 0.9367088607594937
+    },
+    {
+      "threshold": 0.9,
+      "coverage": 0.5866666666666667,
+      "auto_post_error_rate": 0.06818181818181818,
+      "escalation_recall": 0.9367088607594937
+    },
+    {
+      "threshold": 0.94,
+      "coverage": 0.41,
+      "auto_post_error_rate": 0.032520325203252036,
+      "escalation_recall": 0.9746835443037974
+    },
+    {
+      "threshold": 0.96,
+      "coverage": 0.06,
+      "auto_post_error_rate": 0.0,
+      "escalation_recall": 1.0
+    }
+  ]
+}

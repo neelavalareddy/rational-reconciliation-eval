@@ -1,0 +1,2106 @@
+{
+  "notice": "SYNTHETIC DATA: every company, vendor, person and transaction here is fictional and machine-generated. Not real financial records.",
+  "seed": 20260601,
+  "records": [
+    {
+      "id": "SYN-L-0001",
+      "date": "2026-06-01",
+      "amount_cents": -5946,
+      "payee": "Meridian Air",
+      "memo": "family vacation"
+    },
+    {
+      "id": "SYN-L-0002",
+      "date": "2026-06-01",
+      "amount_cents": 592118,
+      "payee": "Quarry Lane Bakery",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0003",
+      "date": "2026-06-01",
+      "amount_cents": -19229,
+      "payee": "Northwind Cloud",
+      "memo": "hosting usage"
+    },
+    {
+      "id": "SYN-L-0004",
+      "date": "2026-06-01",
+      "amount_cents": -3001,
+      "payee": "Corner Cafe",
+      "memo": "breakfast with candidate"
+    },
+    {
+      "id": "SYN-L-0005",
+      "date": "2026-06-02",
+      "amount_cents": 342485,
+      "payee": "Harborlight Studios",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0006",
+      "date": "2026-06-02",
+      "amount_cents": -19192,
+      "payee": "Papertrail Supply",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0007",
+      "date": "2026-06-02",
+      "amount_cents": -84332,
+      "payee": "Happy Pet Media",
+      "memo": "sponsored campaign"
+    },
+    {
+      "id": "SYN-L-0008",
+      "date": "2026-06-02",
+      "amount_cents": -7681,
+      "payee": "Ferropost",
+      "memo": "overnight shipping"
+    },
+    {
+      "id": "SYN-L-0009",
+      "date": "2026-06-02",
+      "amount_cents": -16003,
+      "payee": "Deskmart",
+      "memo": "printer toner"
+    },
+    {
+      "id": "SYN-L-0010",
+      "date": "2026-06-02",
+      "amount_cents": -1816,
+      "payee": "Papertrail Supply",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0011",
+      "date": "2026-06-02",
+      "amount_cents": -734523,
+      "payee": "Payrolla",
+      "memo": "semi-monthly payroll run"
+    },
+    {
+      "id": "SYN-L-0012",
+      "date": "2026-06-02",
+      "amount_cents": -8597,
+      "payee": "Ledgerleaf",
+      "memo": "bookkeeping software"
+    },
+    {
+      "id": "SYN-L-0013",
+      "date": "2026-06-02",
+      "amount_cents": -24262,
+      "payee": "Golden Spoon Diner",
+      "memo": "client lunch"
+    },
+    {
+      "id": "SYN-L-0014",
+      "date": "2026-06-02",
+      "amount_cents": -1687,
+      "payee": "Voltgrid EV Charging",
+      "memo": "fleet charging session"
+    },
+    {
+      "id": "SYN-L-0015",
+      "date": "2026-06-03",
+      "amount_cents": -79905,
+      "payee": "Skillharbor",
+      "memo": "software training course"
+    },
+    {
+      "id": "SYN-L-0016",
+      "date": "2026-06-03",
+      "amount_cents": -53828,
+      "payee": "Pixelkiln",
+      "memo": "design software"
+    },
+    {
+      "id": "SYN-L-0017",
+      "date": "2026-06-03",
+      "amount_cents": 152597,
+      "payee": "Finch and Alder",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0018",
+      "date": "2026-06-03",
+      "amount_cents": -13845,
+      "payee": "Clearbrook Water",
+      "memo": "water bill"
+    },
+    {
+      "id": "SYN-L-0019",
+      "date": "2026-06-03",
+      "amount_cents": 529016,
+      "payee": "Finch and Alder",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0020",
+      "date": "2026-06-03",
+      "amount_cents": -133706,
+      "payee": "Tamsin Okoro",
+      "memo": "contractor hours"
+    },
+    {
+      "id": "SYN-L-0021",
+      "date": "2026-06-04",
+      "amount_cents": -181634,
+      "payee": "Juniper & Vale",
+      "memo": "contract review"
+    },
+    {
+      "id": "SYN-L-0022",
+      "date": "2026-06-04",
+      "amount_cents": -48663,
+      "payee": "Meridian Air",
+      "memo": "flight to client site"
+    },
+    {
+      "id": "SYN-L-0023",
+      "date": "2026-06-04",
+      "amount_cents": -257485,
+      "payee": "Adspark",
+      "memo": "campaign spend"
+    },
+    {
+      "id": "SYN-L-0024",
+      "date": "2026-06-04",
+      "amount_cents": 241355,
+      "payee": "Finch and Alder",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0025",
+      "date": "2026-06-04",
+      "amount_cents": -8011,
+      "payee": "Fiberlane",
+      "memo": "office internet"
+    },
+    {
+      "id": "SYN-L-0026",
+      "date": "2026-06-04",
+      "amount_cents": -67038,
+      "payee": "Happy Pet Media",
+      "memo": "sponsored campaign"
+    },
+    {
+      "id": "SYN-L-0027",
+      "date": "2026-06-04",
+      "amount_cents": -28720,
+      "payee": "Papertrail Supply",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0028",
+      "date": "2026-06-04",
+      "amount_cents": -52336,
+      "payee": "Happy Pet Media",
+      "memo": "sponsored campaign"
+    },
+    {
+      "id": "SYN-L-0029",
+      "date": "2026-06-04",
+      "amount_cents": -82477,
+      "payee": "Halcyon Freight",
+      "memo": "pallet shipping"
+    },
+    {
+      "id": "SYN-L-0030",
+      "date": "2026-06-04",
+      "amount_cents": -60074,
+      "payee": "Tamsin Okoro",
+      "memo": "contractor hours"
+    },
+    {
+      "id": "SYN-L-0031",
+      "date": "2026-06-04",
+      "amount_cents": -15109,
+      "payee": "Costwell Warehouse",
+      "memo": "snacks for team meeting"
+    },
+    {
+      "id": "SYN-L-0032",
+      "date": "2026-06-04",
+      "amount_cents": -9343,
+      "payee": "Clearbrook Water",
+      "memo": "water bill"
+    },
+    {
+      "id": "SYN-L-0033",
+      "date": "2026-06-04",
+      "amount_cents": -27193,
+      "payee": "Parcelfox",
+      "memo": "shipping labels"
+    },
+    {
+      "id": "SYN-L-0034",
+      "date": "2026-06-05",
+      "amount_cents": -36880,
+      "payee": "Costwell Warehouse",
+      "memo": "card receipt"
+    },
+    {
+      "id": "SYN-L-0035",
+      "date": "2026-06-05",
+      "amount_cents": -30283,
+      "payee": "Skillharbor",
+      "memo": "workshop seats"
+    },
+    {
+      "id": "SYN-L-0036",
+      "date": "2026-06-05",
+      "amount_cents": 541598,
+      "payee": "Quarry Lane Bakery",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0037",
+      "date": "2026-06-05",
+      "amount_cents": -18681,
+      "payee": "Tellwave",
+      "memo": "phone lines"
+    },
+    {
+      "id": "SYN-L-0038",
+      "date": "2026-06-05",
+      "amount_cents": -16118,
+      "payee": "Clearbrook Water",
+      "memo": "water bill"
+    },
+    {
+      "id": "SYN-L-0039",
+      "date": "2026-06-05",
+      "amount_cents": -5860,
+      "payee": "Papertrail Supply",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0040",
+      "date": "2026-06-05",
+      "amount_cents": -144260,
+      "payee": "Tamsin Okoro",
+      "memo": "contractor hours"
+    },
+    {
+      "id": "SYN-L-0041",
+      "date": "2026-06-05",
+      "amount_cents": -6876,
+      "payee": "Redwood Kitchen Supplies",
+      "memo": "breakroom supplies"
+    },
+    {
+      "id": "SYN-L-0042",
+      "date": "2026-06-05",
+      "amount_cents": -16856,
+      "payee": "Fiberlane",
+      "memo": "office internet"
+    },
+    {
+      "id": "SYN-L-0043",
+      "date": "2026-06-05",
+      "amount_cents": -51216,
+      "payee": "Voltgrid",
+      "memo": "power bill"
+    },
+    {
+      "id": "SYN-L-0044",
+      "date": "2026-06-05",
+      "amount_cents": -585596,
+      "payee": "Keystone Property",
+      "memo": "office rent"
+    },
+    {
+      "id": "SYN-L-0045",
+      "date": "2026-06-05",
+      "amount_cents": -9902,
+      "payee": "Parcelfox",
+      "memo": "shipping labels"
+    },
+    {
+      "id": "SYN-L-0046",
+      "date": "2026-06-05",
+      "amount_cents": -176045,
+      "payee": "Hartwell Accounting",
+      "memo": "quarterly review"
+    },
+    {
+      "id": "SYN-L-0047",
+      "date": "2026-06-05",
+      "amount_cents": 585634,
+      "payee": "Finch and Alder",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0048",
+      "date": "2026-06-06",
+      "amount_cents": -31488,
+      "payee": "Deskmart",
+      "memo": "printer toner"
+    },
+    {
+      "id": "SYN-L-0049",
+      "date": "2026-06-06",
+      "amount_cents": -28670,
+      "payee": "Parcelfox",
+      "memo": "postage"
+    },
+    {
+      "id": "SYN-L-0050",
+      "date": "2026-06-06",
+      "amount_cents": -1590,
+      "payee": "Voltgrid EV Charging",
+      "memo": "fleet charging session"
+    },
+    {
+      "id": "SYN-L-0051",
+      "date": "2026-06-06",
+      "amount_cents": -16901,
+      "payee": "Bazaarly Marketplace",
+      "memo": "order"
+    },
+    {
+      "id": "SYN-L-0052",
+      "date": "2026-06-06",
+      "amount_cents": -6694,
+      "payee": "Papertrail Supply",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0053",
+      "date": "2026-06-06",
+      "amount_cents": -43732,
+      "payee": "Happy Pet Media",
+      "memo": "sponsored campaign"
+    },
+    {
+      "id": "SYN-L-0054",
+      "date": "2026-06-06",
+      "amount_cents": -43655,
+      "payee": "Tamsin Okoro",
+      "memo": "contractor hours"
+    },
+    {
+      "id": "SYN-L-0055",
+      "date": "2026-06-06",
+      "amount_cents": -18886,
+      "payee": "Skillharbor",
+      "memo": "software training course"
+    },
+    {
+      "id": "SYN-L-0056",
+      "date": "2026-06-06",
+      "amount_cents": -2714,
+      "payee": "Pixelkiln",
+      "memo": "annual plan"
+    },
+    {
+      "id": "SYN-L-0057",
+      "date": "2026-06-06",
+      "amount_cents": -45340,
+      "payee": "Pixelkiln",
+      "memo": "design software"
+    },
+    {
+      "id": "SYN-L-0058",
+      "date": "2026-06-06",
+      "amount_cents": -181960,
+      "payee": "Brightboard Media",
+      "memo": "billboard campaign"
+    },
+    {
+      "id": "SYN-L-0059",
+      "date": "2026-06-06",
+      "amount_cents": -52168,
+      "payee": "Meridian Dental Plan",
+      "memo": "employee plan premium"
+    },
+    {
+      "id": "SYN-L-0060",
+      "date": "2026-06-06",
+      "amount_cents": 478733,
+      "payee": "Finch and Alder",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0061",
+      "date": "2026-06-07",
+      "amount_cents": -7948,
+      "payee": "Deskmart",
+      "memo": "kids school supplies"
+    },
+    {
+      "id": "SYN-L-0062",
+      "date": "2026-06-07",
+      "amount_cents": -685975,
+      "payee": "Payrolla",
+      "memo": "semi-monthly payroll run"
+    },
+    {
+      "id": "SYN-L-0063",
+      "date": "2026-06-07",
+      "amount_cents": -8187,
+      "payee": "Parcelfox",
+      "memo": "shipping labels"
+    },
+    {
+      "id": "SYN-L-0064",
+      "date": "2026-06-07",
+      "amount_cents": -8106,
+      "payee": "Pixelkiln",
+      "memo": "design software"
+    },
+    {
+      "id": "SYN-L-0065",
+      "date": "2026-06-07",
+      "amount_cents": -71725,
+      "payee": "Bazaarly Marketplace",
+      "memo": "desk organizers"
+    },
+    {
+      "id": "SYN-L-0066",
+      "date": "2026-06-07",
+      "amount_cents": -5057,
+      "payee": "Omniride",
+      "memo": "ride to airport"
+    },
+    {
+      "id": "SYN-L-0067",
+      "date": "2026-06-07",
+      "amount_cents": -167365,
+      "payee": "Tamsin Okoro",
+      "memo": "contractor hours"
+    },
+    {
+      "id": "SYN-L-0068",
+      "date": "2026-06-07",
+      "amount_cents": -2745,
+      "payee": "Voltgrid EV Charging",
+      "memo": "fleet charging session"
+    },
+    {
+      "id": "SYN-L-0069",
+      "date": "2026-06-07",
+      "amount_cents": -43704,
+      "payee": "Halcyon Freight",
+      "memo": "pallet shipping"
+    },
+    {
+      "id": "SYN-L-0070",
+      "date": "2026-06-07",
+      "amount_cents": -20780,
+      "payee": "Papertrail Supply",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0071",
+      "date": "2026-06-07",
+      "amount_cents": -312871,
+      "payee": "Keystone Property",
+      "memo": "office rent"
+    },
+    {
+      "id": "SYN-L-0072",
+      "date": "2026-06-08",
+      "amount_cents": -3126,
+      "payee": "Olive Branch Bistro",
+      "memo": "client lunch"
+    },
+    {
+      "id": "SYN-L-0073",
+      "date": "2026-06-08",
+      "amount_cents": -167909,
+      "payee": "Northwind Cloud",
+      "memo": "hosting usage"
+    },
+    {
+      "id": "SYN-L-0074",
+      "date": "2026-06-08",
+      "amount_cents": -34674,
+      "payee": "Skillharbor",
+      "memo": "software training course"
+    },
+    {
+      "id": "SYN-L-0075",
+      "date": "2026-06-08",
+      "amount_cents": -37392,
+      "payee": "Bazaarly Marketplace",
+      "memo": "desk organizers"
+    },
+    {
+      "id": "SYN-L-0076",
+      "date": "2026-06-08",
+      "amount_cents": -344453,
+      "payee": "Keystone Property",
+      "memo": "office rent"
+    },
+    {
+      "id": "SYN-L-0077",
+      "date": "2026-06-08",
+      "amount_cents": -199584,
+      "payee": "Brightboard Media",
+      "memo": "billboard campaign"
+    },
+    {
+      "id": "SYN-L-0078",
+      "date": "2026-06-08",
+      "amount_cents": -34808,
+      "payee": "Stackforge",
+      "memo": "server usage"
+    },
+    {
+      "id": "SYN-L-0079",
+      "date": "2026-06-08",
+      "amount_cents": -246773,
+      "payee": "Tamsin Okoro",
+      "memo": "contractor hours"
+    },
+    {
+      "id": "SYN-L-0080",
+      "date": "2026-06-08",
+      "amount_cents": -4023,
+      "payee": "Fuelstop",
+      "memo": "van fuel"
+    },
+    {
+      "id": "SYN-L-0081",
+      "date": "2026-06-08",
+      "amount_cents": -8956,
+      "payee": "Voltgrid EV Charging",
+      "memo": "fleet charging session"
+    },
+    {
+      "id": "SYN-L-0082",
+      "date": "2026-06-08",
+      "amount_cents": -1136,
+      "payee": "Corner Cafe",
+      "memo": "breakfast with candidate"
+    },
+    {
+      "id": "SYN-L-0083",
+      "date": "2026-06-09",
+      "amount_cents": -11649,
+      "payee": "Taskloom",
+      "memo": "software subscription"
+    },
+    {
+      "id": "SYN-L-0084",
+      "date": "2026-06-09",
+      "amount_cents": -9012,
+      "payee": "Golden Spoon Diner",
+      "memo": "client lunch"
+    },
+    {
+      "id": "SYN-L-0085",
+      "date": "2026-06-09",
+      "amount_cents": 784978,
+      "payee": "Finch and Alder",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0086",
+      "date": "2026-06-09",
+      "amount_cents": -16626,
+      "payee": "Olive Branch Bistro",
+      "memo": "client lunch"
+    },
+    {
+      "id": "SYN-L-0087",
+      "date": "2026-06-09",
+      "amount_cents": -22952,
+      "payee": "Railhop",
+      "memo": "train tickets"
+    },
+    {
+      "id": "SYN-L-0088",
+      "date": "2026-06-09",
+      "amount_cents": -6435,
+      "payee": "Voltgrid EV Charging",
+      "memo": "fleet charging session"
+    },
+    {
+      "id": "SYN-L-0089",
+      "date": "2026-06-09",
+      "amount_cents": -20133,
+      "payee": "Shieldpoint",
+      "memo": "liability insurance"
+    },
+    {
+      "id": "SYN-L-0090",
+      "date": "2026-06-09",
+      "amount_cents": -23884,
+      "payee": "Deskmart",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0091",
+      "date": "2026-06-09",
+      "amount_cents": -6599,
+      "payee": "Tellwave",
+      "memo": "phone lines"
+    },
+    {
+      "id": "SYN-L-0092",
+      "date": "2026-06-09",
+      "amount_cents": -87884,
+      "payee": "Bazaarly Marketplace",
+      "memo": "misc purchase"
+    },
+    {
+      "id": "SYN-L-0093",
+      "date": "2026-06-09",
+      "amount_cents": -17145,
+      "payee": "Papertrail Supply",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0094",
+      "date": "2026-06-10",
+      "amount_cents": -36951,
+      "payee": "Stackforge",
+      "memo": "server usage"
+    },
+    {
+      "id": "SYN-L-0095",
+      "date": "2026-06-10",
+      "amount_cents": -50788,
+      "payee": "Voltgrid",
+      "memo": "power bill"
+    },
+    {
+      "id": "SYN-L-0096",
+      "date": "2026-06-10",
+      "amount_cents": -8672,
+      "payee": "Parcelfox",
+      "memo": "shipping labels"
+    },
+    {
+      "id": "SYN-L-0097",
+      "date": "2026-06-10",
+      "amount_cents": -12351,
+      "payee": "Pawsome Pet Clinic",
+      "memo": "vet visit"
+    },
+    {
+      "id": "SYN-L-0098",
+      "date": "2026-06-10",
+      "amount_cents": -84011,
+      "payee": "Shieldpoint",
+      "memo": "liability insurance"
+    },
+    {
+      "id": "SYN-L-0099",
+      "date": "2026-06-10",
+      "amount_cents": -28796,
+      "payee": "Bazaarly Marketplace",
+      "memo": "printer paper"
+    },
+    {
+      "id": "SYN-L-0100",
+      "date": "2026-06-10",
+      "amount_cents": -4148,
+      "payee": "Omniride",
+      "memo": "misc purchase"
+    },
+    {
+      "id": "SYN-L-0101",
+      "date": "2026-06-10",
+      "amount_cents": 673091,
+      "payee": "Quarry Lane Bakery",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0102",
+      "date": "2026-06-10",
+      "amount_cents": -95022,
+      "payee": "Shieldpoint",
+      "memo": "liability insurance"
+    },
+    {
+      "id": "SYN-L-0103",
+      "date": "2026-06-10",
+      "amount_cents": -380072,
+      "payee": "Keystone Property",
+      "memo": "office rent"
+    },
+    {
+      "id": "SYN-L-0104",
+      "date": "2026-06-10",
+      "amount_cents": -20608,
+      "payee": "Zenfit Gym",
+      "memo": "membership"
+    },
+    {
+      "id": "SYN-L-0105",
+      "date": "2026-06-10",
+      "amount_cents": -46776,
+      "payee": "Pixelkiln",
+      "memo": "annual plan"
+    },
+    {
+      "id": "SYN-L-0106",
+      "date": "2026-06-10",
+      "amount_cents": -147719,
+      "payee": "Lumen Consulting",
+      "memo": "contractor milestone"
+    },
+    {
+      "id": "SYN-L-0107",
+      "date": "2026-06-10",
+      "amount_cents": -72002,
+      "payee": "Stackforge",
+      "memo": "server usage"
+    },
+    {
+      "id": "SYN-L-0108",
+      "date": "2026-06-10",
+      "amount_cents": -11744,
+      "payee": "Redwood Kitchen Supplies",
+      "memo": "breakroom supplies"
+    },
+    {
+      "id": "SYN-L-0109",
+      "date": "2026-06-11",
+      "amount_cents": -61810,
+      "payee": "Northwind Cloud",
+      "memo": "hosting usage"
+    },
+    {
+      "id": "SYN-L-0110",
+      "date": "2026-06-11",
+      "amount_cents": -44483,
+      "payee": "Voltgrid",
+      "memo": "power bill"
+    },
+    {
+      "id": "SYN-L-0111",
+      "date": "2026-06-11",
+      "amount_cents": -68951,
+      "payee": "Bazaarly Marketplace",
+      "memo": "order"
+    },
+    {
+      "id": "SYN-L-0112",
+      "date": "2026-06-11",
+      "amount_cents": -99352,
+      "payee": "Shieldpoint",
+      "memo": "liability insurance"
+    },
+    {
+      "id": "SYN-L-0113",
+      "date": "2026-06-11",
+      "amount_cents": 286726,
+      "payee": "Harborlight Studios",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0114",
+      "date": "2026-06-11",
+      "amount_cents": 898112,
+      "payee": "Quarry Lane Bakery",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0115",
+      "date": "2026-06-11",
+      "amount_cents": -193588,
+      "payee": "Northwind Cloud",
+      "memo": "hosting usage"
+    },
+    {
+      "id": "SYN-L-0116",
+      "date": "2026-06-11",
+      "amount_cents": -142285,
+      "payee": "Adspark",
+      "memo": "campaign spend"
+    },
+    {
+      "id": "SYN-L-0117",
+      "date": "2026-06-11",
+      "amount_cents": -14877,
+      "payee": "Cloudberry",
+      "memo": "order"
+    },
+    {
+      "id": "SYN-L-0118",
+      "date": "2026-06-11",
+      "amount_cents": -14554,
+      "payee": "Stackforge",
+      "memo": "server usage"
+    },
+    {
+      "id": "SYN-L-0119",
+      "date": "2026-06-11",
+      "amount_cents": -54332,
+      "payee": "Skillharbor",
+      "memo": "software training course"
+    },
+    {
+      "id": "SYN-L-0120",
+      "date": "2026-06-12",
+      "amount_cents": -337002,
+      "payee": "Keystone Property",
+      "memo": "office rent"
+    },
+    {
+      "id": "SYN-L-0121",
+      "date": "2026-06-12",
+      "amount_cents": -17815,
+      "payee": "Clearbrook Water",
+      "memo": "water bill"
+    },
+    {
+      "id": "SYN-L-0122",
+      "date": "2026-06-12",
+      "amount_cents": -53334,
+      "payee": "Brightwater Plumbing",
+      "memo": "sink repair"
+    },
+    {
+      "id": "SYN-L-0123",
+      "date": "2026-06-12",
+      "amount_cents": -30957,
+      "payee": "Cloudberry",
+      "memo": "card receipt"
+    },
+    {
+      "id": "SYN-L-0124",
+      "date": "2026-06-12",
+      "amount_cents": -95022,
+      "payee": "Shieldpoint",
+      "memo": "liability insurance"
+    },
+    {
+      "id": "SYN-L-0125",
+      "date": "2026-06-12",
+      "amount_cents": -9276,
+      "payee": "Olive Branch Bistro",
+      "memo": "client lunch"
+    },
+    {
+      "id": "SYN-L-0126",
+      "date": "2026-06-12",
+      "amount_cents": -26191,
+      "payee": "Meridian Dental Plan",
+      "memo": "employee plan premium"
+    },
+    {
+      "id": "SYN-L-0127",
+      "date": "2026-06-12",
+      "amount_cents": -452829,
+      "payee": "Keystone Property",
+      "memo": "office rent"
+    },
+    {
+      "id": "SYN-L-0128",
+      "date": "2026-06-12",
+      "amount_cents": -11904,
+      "payee": "Fuelstop",
+      "memo": "van fuel"
+    },
+    {
+      "id": "SYN-L-0129",
+      "date": "2026-06-12",
+      "amount_cents": -15350,
+      "payee": "Olive Branch Bistro",
+      "memo": "client lunch"
+    },
+    {
+      "id": "SYN-L-0130",
+      "date": "2026-06-12",
+      "amount_cents": -68962,
+      "payee": "Stackforge",
+      "memo": "server usage"
+    },
+    {
+      "id": "SYN-L-0131",
+      "date": "2026-06-12",
+      "amount_cents": -240357,
+      "payee": "Juniper & Vale",
+      "memo": "contract review"
+    },
+    {
+      "id": "SYN-L-0132",
+      "date": "2026-06-12",
+      "amount_cents": -125948,
+      "payee": "Shieldpoint",
+      "memo": "liability insurance"
+    },
+    {
+      "id": "SYN-L-0133",
+      "date": "2026-06-12",
+      "amount_cents": -4551,
+      "payee": "Olive Branch Bistro",
+      "memo": "client lunch"
+    },
+    {
+      "id": "SYN-L-0134",
+      "date": "2026-06-12",
+      "amount_cents": -44483,
+      "payee": "Voltgrid",
+      "memo": "power bill"
+    },
+    {
+      "id": "SYN-L-0135",
+      "date": "2026-06-13",
+      "amount_cents": -183957,
+      "payee": "Tamsin Okoro",
+      "memo": "contractor hours"
+    },
+    {
+      "id": "SYN-L-0136",
+      "date": "2026-06-13",
+      "amount_cents": 409261,
+      "payee": "Finch and Alder",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0137",
+      "date": "2026-06-13",
+      "amount_cents": -5602,
+      "payee": "Fuelstop",
+      "memo": "van fuel"
+    },
+    {
+      "id": "SYN-L-0138",
+      "date": "2026-06-13",
+      "amount_cents": -5276,
+      "payee": "Cloudberry",
+      "memo": "misc purchase"
+    },
+    {
+      "id": "SYN-L-0139",
+      "date": "2026-06-13",
+      "amount_cents": -14983,
+      "payee": "Pixelkiln",
+      "memo": "annual plan"
+    },
+    {
+      "id": "SYN-L-0140",
+      "date": "2026-06-13",
+      "amount_cents": 607611,
+      "payee": "Harborlight Studios",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0141",
+      "date": "2026-06-13",
+      "amount_cents": -5664,
+      "payee": "Stackforge",
+      "memo": "server usage"
+    },
+    {
+      "id": "SYN-L-0142",
+      "date": "2026-06-13",
+      "amount_cents": -9979,
+      "payee": "Ferropost",
+      "memo": "overnight shipping"
+    },
+    {
+      "id": "SYN-L-0143",
+      "date": "2026-06-13",
+      "amount_cents": -1024610,
+      "payee": "Payrolla",
+      "memo": "semi-monthly payroll run"
+    },
+    {
+      "id": "SYN-L-0144",
+      "date": "2026-06-13",
+      "amount_cents": 472942,
+      "payee": "Harborlight Studios",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0145",
+      "date": "2026-06-13",
+      "amount_cents": -18689,
+      "payee": "Olive Branch Bistro",
+      "memo": "client lunch"
+    },
+    {
+      "id": "SYN-L-0146",
+      "date": "2026-06-14",
+      "amount_cents": -23978,
+      "payee": "Papertrail Supply",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0147",
+      "date": "2026-06-14",
+      "amount_cents": -3777,
+      "payee": "Pixelkiln",
+      "memo": "design software"
+    },
+    {
+      "id": "SYN-L-0148",
+      "date": "2026-06-14",
+      "amount_cents": -71022,
+      "payee": "Halcyon Freight",
+      "memo": "pallet shipping"
+    },
+    {
+      "id": "SYN-L-0149",
+      "date": "2026-06-14",
+      "amount_cents": -56804,
+      "payee": "Stackforge",
+      "memo": "server usage"
+    },
+    {
+      "id": "SYN-L-0150",
+      "date": "2026-06-14",
+      "amount_cents": -27322,
+      "payee": "Skillharbor",
+      "memo": "software training course"
+    },
+    {
+      "id": "SYN-L-0151",
+      "date": "2026-06-14",
+      "amount_cents": -5293,
+      "payee": "Ferropost",
+      "memo": "overnight shipping"
+    },
+    {
+      "id": "SYN-L-0152",
+      "date": "2026-06-14",
+      "amount_cents": -142517,
+      "payee": "Shieldpoint",
+      "memo": "liability insurance"
+    },
+    {
+      "id": "SYN-L-0153",
+      "date": "2026-06-14",
+      "amount_cents": -496046,
+      "payee": "Payrolla",
+      "memo": "semi-monthly payroll run"
+    },
+    {
+      "id": "SYN-L-0154",
+      "date": "2026-06-14",
+      "amount_cents": -133966,
+      "payee": "Lumen Consulting",
+      "memo": "contractor milestone"
+    },
+    {
+      "id": "SYN-L-0155",
+      "date": "2026-06-14",
+      "amount_cents": -2904,
+      "payee": "Corner Cafe",
+      "memo": "breakfast with candidate"
+    },
+    {
+      "id": "SYN-L-0156",
+      "date": "2026-06-14",
+      "amount_cents": -8188,
+      "payee": "Ledgerleaf",
+      "memo": "bookkeeping software"
+    },
+    {
+      "id": "SYN-L-0157",
+      "date": "2026-06-14",
+      "amount_cents": -39811,
+      "payee": "Halcyon Freight",
+      "memo": "pallet shipping"
+    },
+    {
+      "id": "SYN-L-0158",
+      "date": "2026-06-14",
+      "amount_cents": -13821,
+      "payee": "Skillharbor",
+      "memo": "software training course"
+    },
+    {
+      "id": "SYN-L-0159",
+      "date": "2026-06-15",
+      "amount_cents": -47361,
+      "payee": "Cloudberry",
+      "memo": "order"
+    },
+    {
+      "id": "SYN-L-0160",
+      "date": "2026-06-15",
+      "amount_cents": -28573,
+      "payee": "Papertrail Supply",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0161",
+      "date": "2026-06-15",
+      "amount_cents": -176932,
+      "payee": "Brightboard Media",
+      "memo": "billboard campaign"
+    },
+    {
+      "id": "SYN-L-0162",
+      "date": "2026-06-15",
+      "amount_cents": 385665,
+      "payee": "Harborlight Studios",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0163",
+      "date": "2026-06-15",
+      "amount_cents": -23373,
+      "payee": "Railhop",
+      "memo": "train tickets"
+    },
+    {
+      "id": "SYN-L-0164",
+      "date": "2026-06-15",
+      "amount_cents": -26658,
+      "payee": "Skillharbor",
+      "memo": "software training course"
+    },
+    {
+      "id": "SYN-L-0165",
+      "date": "2026-06-15",
+      "amount_cents": -36364,
+      "payee": "Costwell Warehouse",
+      "memo": "snacks for team meeting"
+    },
+    {
+      "id": "SYN-L-0166",
+      "date": "2026-06-15",
+      "amount_cents": -16685,
+      "payee": "Ledgerleaf",
+      "memo": "bookkeeping software"
+    },
+    {
+      "id": "SYN-L-0167",
+      "date": "2026-06-15",
+      "amount_cents": -75163,
+      "payee": "Stackforge",
+      "memo": "server usage"
+    },
+    {
+      "id": "SYN-L-0168",
+      "date": "2026-06-15",
+      "amount_cents": -11694,
+      "payee": "Bazaarly Marketplace",
+      "memo": "desk organizers"
+    },
+    {
+      "id": "SYN-L-0169",
+      "date": "2026-06-15",
+      "amount_cents": -126329,
+      "payee": "Shieldpoint",
+      "memo": "liability insurance"
+    },
+    {
+      "id": "SYN-L-0170",
+      "date": "2026-06-16",
+      "amount_cents": -365902,
+      "payee": "Keystone Property",
+      "memo": "office rent"
+    },
+    {
+      "id": "SYN-L-0171",
+      "date": "2026-06-16",
+      "amount_cents": -5402,
+      "payee": "Olive Branch Bistro",
+      "memo": "client lunch"
+    },
+    {
+      "id": "SYN-L-0172",
+      "date": "2026-06-16",
+      "amount_cents": -130173,
+      "payee": "Shieldpoint",
+      "memo": "liability insurance"
+    },
+    {
+      "id": "SYN-L-0173",
+      "date": "2026-06-16",
+      "amount_cents": -143534,
+      "payee": "Shieldpoint",
+      "memo": "liability insurance"
+    },
+    {
+      "id": "SYN-L-0174",
+      "date": "2026-06-16",
+      "amount_cents": -6652,
+      "payee": "Papertrail Supply",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0175",
+      "date": "2026-06-16",
+      "amount_cents": -5830,
+      "payee": "Cloudberry",
+      "memo": "card receipt"
+    },
+    {
+      "id": "SYN-L-0176",
+      "date": "2026-06-16",
+      "amount_cents": -22609,
+      "payee": "Little Sprouts Daycare",
+      "memo": "weekly care"
+    },
+    {
+      "id": "SYN-L-0177",
+      "date": "2026-06-16",
+      "amount_cents": -42948,
+      "payee": "Fuelstop",
+      "memo": "road trip weekend"
+    },
+    {
+      "id": "SYN-L-0178",
+      "date": "2026-06-16",
+      "amount_cents": -33286,
+      "payee": "Meridian Air",
+      "memo": "flight to client site"
+    },
+    {
+      "id": "SYN-L-0179",
+      "date": "2026-06-16",
+      "amount_cents": -24927,
+      "payee": "Parcelfox",
+      "memo": "shipping labels"
+    },
+    {
+      "id": "SYN-L-0180",
+      "date": "2026-06-16",
+      "amount_cents": -7479,
+      "payee": "Fuelstop",
+      "memo": "van fuel"
+    },
+    {
+      "id": "SYN-L-0181",
+      "date": "2026-06-17",
+      "amount_cents": -56804,
+      "payee": "Stackforge",
+      "memo": "server usage"
+    },
+    {
+      "id": "SYN-L-0182",
+      "date": "2026-06-17",
+      "amount_cents": -14854,
+      "payee": "Clearbrook Water",
+      "memo": "water bill"
+    },
+    {
+      "id": "SYN-L-0183",
+      "date": "2026-06-17",
+      "amount_cents": -183451,
+      "payee": "Brightboard Media",
+      "memo": "billboard campaign"
+    },
+    {
+      "id": "SYN-L-0184",
+      "date": "2026-06-17",
+      "amount_cents": -201088,
+      "payee": "Northwind Cloud",
+      "memo": "hosting usage"
+    },
+    {
+      "id": "SYN-L-0185",
+      "date": "2026-06-17",
+      "amount_cents": -167887,
+      "payee": "Hartwell Accounting",
+      "memo": "quarterly review"
+    },
+    {
+      "id": "SYN-L-0186",
+      "date": "2026-06-17",
+      "amount_cents": -72264,
+      "payee": "Stayloft Hotels",
+      "memo": "client visit lodging"
+    },
+    {
+      "id": "SYN-L-0187",
+      "date": "2026-06-18",
+      "amount_cents": -14383,
+      "payee": "Stayloft Hotels",
+      "memo": "client visit lodging"
+    },
+    {
+      "id": "SYN-L-0188",
+      "date": "2026-06-18",
+      "amount_cents": 210478,
+      "payee": "Harborlight Studios",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0189",
+      "date": "2026-06-18",
+      "amount_cents": -63174,
+      "payee": "Meridian Dental Plan",
+      "memo": "employee plan premium"
+    },
+    {
+      "id": "SYN-L-0190",
+      "date": "2026-06-18",
+      "amount_cents": -21456,
+      "payee": "Costwell Warehouse",
+      "memo": "snacks for team meeting"
+    },
+    {
+      "id": "SYN-L-0191",
+      "date": "2026-06-18",
+      "amount_cents": -2939,
+      "payee": "Olive Branch Bistro",
+      "memo": "client lunch"
+    },
+    {
+      "id": "SYN-L-0192",
+      "date": "2026-06-18",
+      "amount_cents": -8604,
+      "payee": "Voltgrid EV Charging",
+      "memo": "fleet charging session"
+    },
+    {
+      "id": "SYN-L-0193",
+      "date": "2026-06-18",
+      "amount_cents": -14721,
+      "payee": "Streamnest",
+      "memo": "home streaming plan"
+    },
+    {
+      "id": "SYN-L-0194",
+      "date": "2026-06-18",
+      "amount_cents": -2420,
+      "payee": "Golden Spoon Diner",
+      "memo": "team dinner"
+    },
+    {
+      "id": "SYN-L-0195",
+      "date": "2026-06-18",
+      "amount_cents": -38829,
+      "payee": "Costwell Warehouse",
+      "memo": "snacks for team meeting"
+    },
+    {
+      "id": "SYN-L-0196",
+      "date": "2026-06-18",
+      "amount_cents": -24927,
+      "payee": "Parcelfox",
+      "memo": "shipping labels"
+    },
+    {
+      "id": "SYN-L-0197",
+      "date": "2026-06-18",
+      "amount_cents": -18583,
+      "payee": "Ledgerleaf",
+      "memo": "bookkeeping software"
+    },
+    {
+      "id": "SYN-L-0198",
+      "date": "2026-06-18",
+      "amount_cents": -49871,
+      "payee": "Voltgrid",
+      "memo": "power bill"
+    },
+    {
+      "id": "SYN-L-0199",
+      "date": "2026-06-18",
+      "amount_cents": -14038,
+      "payee": "Northwind Cloud",
+      "memo": "hosting usage"
+    },
+    {
+      "id": "SYN-L-0200",
+      "date": "2026-06-19",
+      "amount_cents": -72310,
+      "payee": "Brightboard Media",
+      "memo": "billboard campaign"
+    },
+    {
+      "id": "SYN-L-0201",
+      "date": "2026-06-19",
+      "amount_cents": -45286,
+      "payee": "Pixelkiln",
+      "memo": "design software"
+    },
+    {
+      "id": "SYN-L-0202",
+      "date": "2026-06-19",
+      "amount_cents": -30730,
+      "payee": "Meridian Air",
+      "memo": "flight to client site"
+    },
+    {
+      "id": "SYN-L-0203",
+      "date": "2026-06-19",
+      "amount_cents": -17138,
+      "payee": "Clearbrook Water",
+      "memo": "water bill"
+    },
+    {
+      "id": "SYN-L-0204",
+      "date": "2026-06-19",
+      "amount_cents": -11146,
+      "payee": "Ledgerleaf",
+      "memo": "bookkeeping software"
+    },
+    {
+      "id": "SYN-L-0205",
+      "date": "2026-06-19",
+      "amount_cents": -2785,
+      "payee": "Ferropost",
+      "memo": "overnight shipping"
+    },
+    {
+      "id": "SYN-L-0206",
+      "date": "2026-06-19",
+      "amount_cents": -11078,
+      "payee": "Fuelstop",
+      "memo": "van fuel"
+    },
+    {
+      "id": "SYN-L-0207",
+      "date": "2026-06-19",
+      "amount_cents": -69497,
+      "payee": "Bazaarly Marketplace",
+      "memo": "card receipt"
+    },
+    {
+      "id": "SYN-L-0208",
+      "date": "2026-06-19",
+      "amount_cents": -68526,
+      "payee": "Stackforge",
+      "memo": "server usage"
+    },
+    {
+      "id": "SYN-L-0209",
+      "date": "2026-06-19",
+      "amount_cents": -120480,
+      "payee": "Juniper & Vale",
+      "memo": "contract review"
+    },
+    {
+      "id": "SYN-L-0210",
+      "date": "2026-06-20",
+      "amount_cents": -12704,
+      "payee": "Olive Branch Bistro",
+      "memo": "client lunch"
+    },
+    {
+      "id": "SYN-L-0211",
+      "date": "2026-06-20",
+      "amount_cents": -31089,
+      "payee": "Adspark",
+      "memo": "campaign spend"
+    },
+    {
+      "id": "SYN-L-0212",
+      "date": "2026-06-20",
+      "amount_cents": -47278,
+      "payee": "Halcyon Freight",
+      "memo": "pallet shipping"
+    },
+    {
+      "id": "SYN-L-0213",
+      "date": "2026-06-20",
+      "amount_cents": -14231,
+      "payee": "Stackforge",
+      "memo": "server usage"
+    },
+    {
+      "id": "SYN-L-0214",
+      "date": "2026-06-20",
+      "amount_cents": -20677,
+      "payee": "Olive Branch Bistro",
+      "memo": "client lunch"
+    },
+    {
+      "id": "SYN-L-0215",
+      "date": "2026-06-20",
+      "amount_cents": -6343,
+      "payee": "Clearbrook Water",
+      "memo": "water bill"
+    },
+    {
+      "id": "SYN-L-0216",
+      "date": "2026-06-20",
+      "amount_cents": -291641,
+      "payee": "Lumen Consulting",
+      "memo": "contractor milestone"
+    },
+    {
+      "id": "SYN-L-0217",
+      "date": "2026-06-20",
+      "amount_cents": -34859,
+      "payee": "Meridian Dental Plan",
+      "memo": "employee plan premium"
+    },
+    {
+      "id": "SYN-L-0218",
+      "date": "2026-06-20",
+      "amount_cents": -4205,
+      "payee": "Omniride",
+      "memo": "ride to airport"
+    },
+    {
+      "id": "SYN-L-0219",
+      "date": "2026-06-20",
+      "amount_cents": -19023,
+      "payee": "Ferropost",
+      "memo": "overnight shipping"
+    },
+    {
+      "id": "SYN-L-0220",
+      "date": "2026-06-20",
+      "amount_cents": -83861,
+      "payee": "Bazaarly Marketplace",
+      "memo": "desk organizers"
+    },
+    {
+      "id": "SYN-L-0221",
+      "date": "2026-06-20",
+      "amount_cents": -89975,
+      "payee": "Happy Pet Media",
+      "memo": "sponsored campaign"
+    },
+    {
+      "id": "SYN-L-0222",
+      "date": "2026-06-21",
+      "amount_cents": -24564,
+      "payee": "Cloudberry",
+      "memo": "workspace seats"
+    },
+    {
+      "id": "SYN-L-0223",
+      "date": "2026-06-21",
+      "amount_cents": -17029,
+      "payee": "Taskloom",
+      "memo": "team plan"
+    },
+    {
+      "id": "SYN-L-0224",
+      "date": "2026-06-21",
+      "amount_cents": -76467,
+      "payee": "Halcyon Freight",
+      "memo": "pallet shipping"
+    },
+    {
+      "id": "SYN-L-0225",
+      "date": "2026-06-21",
+      "amount_cents": -42181,
+      "payee": "Meridian Dental Plan",
+      "memo": "employee plan premium"
+    },
+    {
+      "id": "SYN-L-0226",
+      "date": "2026-06-21",
+      "amount_cents": -242941,
+      "payee": "Juniper & Vale",
+      "memo": "contract review"
+    },
+    {
+      "id": "SYN-L-0227",
+      "date": "2026-06-21",
+      "amount_cents": -19310,
+      "payee": "Pixelkiln",
+      "memo": "design software"
+    },
+    {
+      "id": "SYN-L-0228",
+      "date": "2026-06-21",
+      "amount_cents": -709711,
+      "payee": "Payrolla",
+      "memo": "semi-monthly payroll run"
+    },
+    {
+      "id": "SYN-L-0229",
+      "date": "2026-06-21",
+      "amount_cents": -5742,
+      "payee": "Redwood Kitchen Supplies",
+      "memo": "breakroom supplies"
+    },
+    {
+      "id": "SYN-L-0230",
+      "date": "2026-06-21",
+      "amount_cents": -59525,
+      "payee": "Halcyon Freight",
+      "memo": "pallet shipping"
+    },
+    {
+      "id": "SYN-L-0231",
+      "date": "2026-06-21",
+      "amount_cents": -3355,
+      "payee": "Fuelstop",
+      "memo": "van fuel"
+    },
+    {
+      "id": "SYN-L-0232",
+      "date": "2026-06-21",
+      "amount_cents": -149738,
+      "payee": "Northwind Cloud",
+      "memo": "hosting usage"
+    },
+    {
+      "id": "SYN-L-0233",
+      "date": "2026-06-21",
+      "amount_cents": -18122,
+      "payee": "Costwell Warehouse",
+      "memo": "snacks for team meeting"
+    },
+    {
+      "id": "SYN-L-0234",
+      "date": "2026-06-21",
+      "amount_cents": -79716,
+      "payee": "Happy Pet Media",
+      "memo": "sponsored campaign"
+    },
+    {
+      "id": "SYN-L-0235",
+      "date": "2026-06-21",
+      "amount_cents": -28047,
+      "payee": "Meridian Air",
+      "memo": "flight to client site"
+    },
+    {
+      "id": "SYN-L-0236",
+      "date": "2026-06-21",
+      "amount_cents": -23059,
+      "payee": "Railhop",
+      "memo": "train tickets"
+    },
+    {
+      "id": "SYN-L-0237",
+      "date": "2026-06-22",
+      "amount_cents": -30317,
+      "payee": "Voltgrid",
+      "memo": "power bill"
+    },
+    {
+      "id": "SYN-L-0238",
+      "date": "2026-06-22",
+      "amount_cents": -103927,
+      "payee": "Halcyon Freight",
+      "memo": "pallet shipping"
+    },
+    {
+      "id": "SYN-L-0239",
+      "date": "2026-06-22",
+      "amount_cents": -41787,
+      "payee": "Meridian Dental Plan",
+      "memo": "employee plan premium"
+    },
+    {
+      "id": "SYN-L-0240",
+      "date": "2026-06-22",
+      "amount_cents": -3005,
+      "payee": "Redwood Kitchen Supplies",
+      "memo": "breakroom supplies"
+    },
+    {
+      "id": "SYN-L-0241",
+      "date": "2026-06-22",
+      "amount_cents": -2785,
+      "payee": "Ferropost",
+      "memo": "overnight shipping"
+    },
+    {
+      "id": "SYN-L-0242",
+      "date": "2026-06-22",
+      "amount_cents": -44770,
+      "payee": "Cloudberry",
+      "memo": "compute instances"
+    },
+    {
+      "id": "SYN-L-0243",
+      "date": "2026-06-22",
+      "amount_cents": -93658,
+      "payee": "Northwind Cloud",
+      "memo": "hosting usage"
+    },
+    {
+      "id": "SYN-L-0244",
+      "date": "2026-06-22",
+      "amount_cents": -10899,
+      "payee": "Taskloom",
+      "memo": "team plan"
+    },
+    {
+      "id": "SYN-L-0245",
+      "date": "2026-06-22",
+      "amount_cents": 887090,
+      "payee": "Harborlight Studios",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0246",
+      "date": "2026-06-22",
+      "amount_cents": -766000,
+      "payee": "Payrolla",
+      "memo": "semi-monthly payroll run"
+    },
+    {
+      "id": "SYN-L-0247",
+      "date": "2026-06-22",
+      "amount_cents": -18861,
+      "payee": "Railhop",
+      "memo": "train tickets"
+    },
+    {
+      "id": "SYN-L-0248",
+      "date": "2026-06-22",
+      "amount_cents": -230294,
+      "payee": "Adspark",
+      "memo": "campaign spend"
+    },
+    {
+      "id": "SYN-L-0249",
+      "date": "2026-06-22",
+      "amount_cents": -202985,
+      "payee": "Northwind Cloud",
+      "memo": "hosting usage"
+    },
+    {
+      "id": "SYN-L-0250",
+      "date": "2026-06-22",
+      "amount_cents": -29647,
+      "payee": "Skillharbor",
+      "memo": "workshop seats"
+    },
+    {
+      "id": "SYN-L-0251",
+      "date": "2026-06-22",
+      "amount_cents": -2199,
+      "payee": "Omniride",
+      "memo": "misc purchase"
+    },
+    {
+      "id": "SYN-L-0252",
+      "date": "2026-06-22",
+      "amount_cents": -225939,
+      "payee": "Brightboard Media",
+      "memo": "billboard campaign"
+    },
+    {
+      "id": "SYN-L-0253",
+      "date": "2026-06-23",
+      "amount_cents": -15575,
+      "payee": "Velvet Thread",
+      "memo": "jacket"
+    },
+    {
+      "id": "SYN-L-0254",
+      "date": "2026-06-23",
+      "amount_cents": -37877,
+      "payee": "Voltgrid",
+      "memo": "power bill"
+    },
+    {
+      "id": "SYN-L-0255",
+      "date": "2026-06-23",
+      "amount_cents": -77774,
+      "payee": "Bazaarly Marketplace",
+      "memo": "laptop dock"
+    },
+    {
+      "id": "SYN-L-0256",
+      "date": "2026-06-23",
+      "amount_cents": -38402,
+      "payee": "Stayloft Hotels",
+      "memo": "client visit lodging"
+    },
+    {
+      "id": "SYN-L-0257",
+      "date": "2026-06-23",
+      "amount_cents": -141624,
+      "payee": "Shieldpoint",
+      "memo": "liability insurance"
+    },
+    {
+      "id": "SYN-L-0258",
+      "date": "2026-06-23",
+      "amount_cents": -177857,
+      "payee": "Northwind Cloud",
+      "memo": "hosting usage"
+    },
+    {
+      "id": "SYN-L-0259",
+      "date": "2026-06-23",
+      "amount_cents": -16448,
+      "payee": "Golden Spoon Diner",
+      "memo": "birthday dinner for sister"
+    },
+    {
+      "id": "SYN-L-0260",
+      "date": "2026-06-23",
+      "amount_cents": -19203,
+      "payee": "Ledgerleaf",
+      "memo": "bookkeeping software"
+    },
+    {
+      "id": "SYN-L-0261",
+      "date": "2026-06-23",
+      "amount_cents": -151706,
+      "payee": "Northwind Cloud",
+      "memo": "hosting usage"
+    },
+    {
+      "id": "SYN-L-0262",
+      "date": "2026-06-23",
+      "amount_cents": -3167,
+      "payee": "Railhop",
+      "memo": "train tickets"
+    },
+    {
+      "id": "SYN-L-0263",
+      "date": "2026-06-23",
+      "amount_cents": -1326327,
+      "payee": "Payrolla",
+      "memo": "semi-monthly payroll run"
+    },
+    {
+      "id": "SYN-L-0264",
+      "date": "2026-06-23",
+      "amount_cents": -18416,
+      "payee": "Clearbrook Water",
+      "memo": "water bill"
+    },
+    {
+      "id": "SYN-L-0265",
+      "date": "2026-06-23",
+      "amount_cents": -51191,
+      "payee": "Stayloft Hotels",
+      "memo": "client visit lodging"
+    },
+    {
+      "id": "SYN-L-0266",
+      "date": "2026-06-23",
+      "amount_cents": -79694,
+      "payee": "Happy Pet Media",
+      "memo": "sponsored campaign"
+    },
+    {
+      "id": "SYN-L-0267",
+      "date": "2026-06-23",
+      "amount_cents": -13032,
+      "payee": "Stayloft Hotels",
+      "memo": "client visit lodging"
+    },
+    {
+      "id": "SYN-L-0268",
+      "date": "2026-06-23",
+      "amount_cents": -15078,
+      "payee": "Papertrail Supply",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0269",
+      "date": "2026-06-23",
+      "amount_cents": -21169,
+      "payee": "Stayloft Hotels",
+      "memo": "anniversary weekend"
+    },
+    {
+      "id": "SYN-L-0270",
+      "date": "2026-06-24",
+      "amount_cents": -79885,
+      "payee": "Stayloft Hotels",
+      "memo": "client visit lodging"
+    },
+    {
+      "id": "SYN-L-0271",
+      "date": "2026-06-24",
+      "amount_cents": -3681,
+      "payee": "Corner Cafe",
+      "memo": "breakfast with candidate"
+    },
+    {
+      "id": "SYN-L-0272",
+      "date": "2026-06-24",
+      "amount_cents": -28054,
+      "payee": "Streamnest",
+      "memo": "home streaming plan"
+    },
+    {
+      "id": "SYN-L-0273",
+      "date": "2026-06-24",
+      "amount_cents": -6947,
+      "payee": "Railhop",
+      "memo": "train tickets"
+    },
+    {
+      "id": "SYN-L-0274",
+      "date": "2026-06-24",
+      "amount_cents": -22335,
+      "payee": "Pixelkiln",
+      "memo": "design software"
+    },
+    {
+      "id": "SYN-L-0275",
+      "date": "2026-06-24",
+      "amount_cents": -47582,
+      "payee": "Bazaarly Marketplace",
+      "memo": "external monitor"
+    },
+    {
+      "id": "SYN-L-0276",
+      "date": "2026-06-24",
+      "amount_cents": -36615,
+      "payee": "Costwell Warehouse",
+      "memo": "order"
+    },
+    {
+      "id": "SYN-L-0277",
+      "date": "2026-06-24",
+      "amount_cents": -67450,
+      "payee": "Stayloft Hotels",
+      "memo": "client visit lodging"
+    },
+    {
+      "id": "SYN-L-0278",
+      "date": "2026-06-24",
+      "amount_cents": -19014,
+      "payee": "Ledgerleaf",
+      "memo": "bookkeeping software"
+    },
+    {
+      "id": "SYN-L-0279",
+      "date": "2026-06-24",
+      "amount_cents": -39310,
+      "payee": "Tellwave",
+      "memo": "phone lines"
+    },
+    {
+      "id": "SYN-L-0280",
+      "date": "2026-06-24",
+      "amount_cents": 385214,
+      "payee": "Quarry Lane Bakery",
+      "memo": "customer invoice"
+    },
+    {
+      "id": "SYN-L-0281",
+      "date": "2026-06-24",
+      "amount_cents": -7051,
+      "payee": "Voltgrid EV Charging",
+      "memo": "fleet charging session"
+    },
+    {
+      "id": "SYN-L-0282",
+      "date": "2026-06-24",
+      "amount_cents": -94708,
+      "payee": "Juniper & Vale",
+      "memo": "contract review"
+    },
+    {
+      "id": "SYN-L-0283",
+      "date": "2026-06-24",
+      "amount_cents": -21012,
+      "payee": "Pixelkiln",
+      "memo": "annual plan"
+    },
+    {
+      "id": "SYN-L-0284",
+      "date": "2026-06-24",
+      "amount_cents": -13855,
+      "payee": "Fiberlane",
+      "memo": "office internet"
+    },
+    {
+      "id": "SYN-L-0285",
+      "date": "2026-06-24",
+      "amount_cents": -44831,
+      "payee": "Deskmart",
+      "memo": "office supplies"
+    },
+    {
+      "id": "SYN-L-0286",
+      "date": "2026-06-25",
+      "amount_cents": -17441,
+      "payee": "Halcyon Freight",
+      "memo": "pallet shipping"
+    },
+    {
+      "id": "SYN-L-0287",
+      "date": "2026-06-25",
+      "amount_cents": -26273,
+      "payee": "Fiberlane",
+      "memo": "office internet"
+    },
+    {
+      "id": "SYN-L-0288",
+      "date": "2026-06-25",
+      "amount_cents": -5413,
+      "payee": "Ledgerleaf",
+      "memo": "bookkeeping software"
+    },
+    {
+      "id": "SYN-L-0289",
+      "date": "2026-06-25",
+      "amount_cents": -24726,
+      "payee": "Happy Pet Media",
+      "memo": "sponsored campaign"
+    },
+    {
+      "id": "SYN-L-0290",
+      "date": "2026-06-25",
+      "amount_cents": -5916,
+      "payee": "Omniride",
+      "memo": "card receipt"
+    },
+    {
+      "id": "SYN-L-0291",
+      "date": "2026-06-25",
+      "amount_cents": -14429,
+      "payee": "Little Sprouts Daycare",
+      "memo": "weekly care"
+    },
+    {
+      "id": "SYN-L-0292",
+      "date": "2026-06-25",
+      "amount_cents": -319299,
+      "payee": "Lumen Consulting",
+      "memo": "contractor milestone"
+    },
+    {
+      "id": "SYN-L-0293",
+      "date": "2026-06-25",
+      "amount_cents": -124227,
+      "payee": "Juniper & Vale",
+      "memo": "contract review"
+    },
+    {
+      "id": "SYN-L-0294",
+      "date": "2026-06-25",
+      "amount_cents": -294006,
+      "payee": "Adspark",
+      "memo": "campaign spend"
+    },
+    {
+      "id": "SYN-L-0295",
+      "date": "2026-06-25",
+      "amount_cents": -22645,
+      "payee": "Fiberlane",
+      "memo": "office internet"
+    },
+    {
+      "id": "SYN-L-0296",
+      "date": "2026-06-25",
+      "amount_cents": -62370,
+      "payee": "Stackforge",
+      "memo": "server usage"
+    },
+    {
+      "id": "SYN-L-0297",
+      "date": "2026-06-25",
+      "amount_cents": -60887,
+      "payee": "Stayloft Hotels",
+      "memo": "client visit lodging"
+    },
+    {
+      "id": "SYN-L-0298",
+      "date": "2026-06-25",
+      "amount_cents": -35486,
+      "payee": "Meridian Dental Plan",
+      "memo": "employee plan premium"
+    },
+    {
+      "id": "SYN-L-0299",
+      "date": "2026-06-26",
+      "amount_cents": -296328,
+      "payee": "Juniper & Vale",
+      "memo": "contract review"
+    },
+    {
+      "id": "SYN-L-0300",
+      "date": "2026-06-27",
+      "amount_cents": -3681,
+      "payee": "Corner Cafe",
+      "memo": "breakfast with candidate"
+    }
+  ]
+}

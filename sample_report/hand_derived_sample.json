@@ -1,0 +1,31 @@
+{
+  "notice": "SYNTHETIC DATA: every company, vendor, person and transaction here is fictional.",
+  "provenance": "HAND-DERIVED by reading the code against the 10-row worked example. NOT program output, and NOT results for the 300-row dataset.",
+  "threshold": 0.8,
+  "reference": {
+    "transactions": 10,
+    "categorization_accuracy": 0.7,
+    "matching": {"precision": 1.0, "recall": 1.0, "f1": 1.0, "correct_links": 8, "predicted_links": 8, "true_links": 8},
+    "auto_post": {"coverage": 0.6, "error_rate": 0.16667, "posted": 6, "wrong": 1, "wrong_account": 1, "wrong_match": 0, "should_have_escalated": 0},
+    "escalation": {"precision": 0.75, "recall": 1.0, "f1": 0.85714, "escalated": 4, "should_escalate": 3, "correct": 3},
+    "calibration": {
+      "expected_calibration_error": 0.1406,
+      "buckets": [
+        {"low": 0.0, "high": 0.2, "count": 3, "mean_confidence": 0.072, "observed_safe": 0.0},
+        {"low": 0.2, "high": 0.4, "count": 0, "mean_confidence": null, "observed_safe": null},
+        {"low": 0.4, "high": 0.6, "count": 1, "mean_confidence": 0.5, "observed_safe": 0.0},
+        {"low": 0.6, "high": 0.8, "count": 0, "mean_confidence": null, "observed_safe": null},
+        {"low": 0.8, "high": 0.9, "count": 0, "mean_confidence": null, "observed_safe": null},
+        {"low": 0.9, "high": 1.0, "count": 6, "mean_confidence": 0.94833, "observed_safe": 0.83333}
+      ]
+    }
+  },
+  "baseline": {
+    "transactions": 10,
+    "categorization_accuracy": 0.7,
+    "matching": {"precision": 1.0, "recall": 0.625, "f1": 0.76923, "correct_links": 5, "predicted_links": 5, "true_links": 8},
+    "auto_post": {"coverage": 1.0, "error_rate": 0.7, "posted": 10, "wrong": 7, "wrong_account": 3, "wrong_match": 2, "should_have_escalated": 3},
+    "escalation": {"precision": null, "recall": 0.0, "f1": null, "escalated": 0, "should_escalate": 3, "correct": 0},
+    "calibration": {"expected_calibration_error": 0.7}
+  }
+}

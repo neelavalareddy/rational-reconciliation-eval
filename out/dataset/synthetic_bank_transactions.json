@@ -1,0 +1,1806 @@
+{
+  "notice": "SYNTHETIC DATA: every company, vendor, person and transaction here is fictional and machine-generated. Not real financial records.",
+  "seed": 20260601,
+  "records": [
+    {
+      "id": "SYN-B-0001",
+      "date": "2026-06-01",
+      "amount_cents": -349573,
+      "description": "ACH P2P TRANSFER 8384"
+    },
+    {
+      "id": "SYN-B-0002",
+      "date": "2026-06-01",
+      "amount_cents": -19229,
+      "description": "NORTHWIND CLD SVC 3160"
+    },
+    {
+      "id": "SYN-B-0003",
+      "date": "2026-06-01",
+      "amount_cents": -5946,
+      "description": "POS MERIDIAN AIR 1916"
+    },
+    {
+      "id": "SYN-B-0004",
+      "date": "2026-06-01",
+      "amount_cents": -3001,
+      "description": "CORNER CAFE 6181"
+    },
+    {
+      "id": "SYN-B-0005",
+      "date": "2026-06-02",
+      "amount_cents": -7681,
+      "description": "FERROPOST 6901"
+    },
+    {
+      "id": "SYN-B-0006",
+      "date": "2026-06-02",
+      "amount_cents": -1012,
+      "description": "VOLTGRID EV CHARGING 2490"
+    },
+    {
+      "id": "SYN-B-0007",
+      "date": "2026-06-02",
+      "amount_cents": 601375,
+      "description": "ACH QUARRY LANE BAKERY CUSTOMER PMT 5628"
+    },
+    {
+      "id": "SYN-B-0008",
+      "date": "2026-06-02",
+      "amount_cents": -19192,
+      "description": "POS PAPERTRAIL SUPPLY 2907"
+    },
+    {
+      "id": "SYN-B-0009",
+      "date": "2026-06-02",
+      "amount_cents": -16003,
+      "description": "POS DESKMART 5554"
+    },
+    {
+      "id": "SYN-B-0010",
+      "date": "2026-06-02",
+      "amount_cents": -734523,
+      "description": "PAYROLLA 9474"
+    },
+    {
+      "id": "SYN-B-0011",
+      "date": "2026-06-02",
+      "amount_cents": -216895,
+      "description": "WIRE OUT REF 5808"
+    },
+    {
+      "id": "SYN-B-0012",
+      "date": "2026-06-02",
+      "amount_cents": -8462,
+      "description": "ACH LEDGERLEAF 7133"
+    },
+    {
+      "id": "SYN-B-0013",
+      "date": "2026-06-02",
+      "amount_cents": 342485,
+      "description": "POS HARBORLIGHT STUDIOS CUSTOMER PMT 3408"
+    },
+    {
+      "id": "SYN-B-0014",
+      "date": "2026-06-02",
+      "amount_cents": -24262,
+      "description": "POS GOLDEN SPOON DINER 5623"
+    },
+    {
+      "id": "SYN-B-0015",
+      "date": "2026-06-03",
+      "amount_cents": 152597,
+      "description": "FINCH ALDER CUSTOMER PMT 5488"
+    },
+    {
+      "id": "SYN-B-0016",
+      "date": "2026-06-04",
+      "amount_cents": -83541,
+      "description": "HAPPY PET MEDIA 3296"
+    },
+    {
+      "id": "SYN-B-0017",
+      "date": "2026-06-04",
+      "amount_cents": -451685,
+      "description": "ACH DEBIT MISC 9083"
+    },
+    {
+      "id": "SYN-B-0018",
+      "date": "2026-06-04",
+      "amount_cents": 532229,
+      "description": "POS FINCH ALDER CUSTOMER PMT 1999"
+    },
+    {
+      "id": "SYN-B-0019",
+      "date": "2026-06-04",
+      "amount_cents": -181634,
+      "description": "JUNIPER VALE 7662"
+    },
+    {
+      "id": "SYN-B-0020",
+      "date": "2026-06-04",
+      "amount_cents": -257485,
+      "description": "ADSPARK 6480"
+    },
+    {
+      "id": "SYN-B-0021",
+      "date": "2026-06-04",
+      "amount_cents": -82477,
+      "description": "ACH HALCYON FREIGHT 9183"
+    },
+    {
+      "id": "SYN-B-0022",
+      "date": "2026-06-04",
+      "amount_cents": -48663,
+      "description": "MERIDIAN AIR 3322"
+    },
+    {
+      "id": "SYN-B-0023",
+      "date": "2026-06-04",
+      "amount_cents": -1636,
+      "description": "POS PAPERTRAIL SUPPLY 7373"
+    },
+    {
+      "id": "SYN-B-0024",
+      "date": "2026-06-04",
+      "amount_cents": -28616,
+      "description": "FIBERLANE 3397"
+    },
+    {
+      "id": "SYN-B-0025",
+      "date": "2026-06-04",
+      "amount_cents": -79905,
+      "description": "SKILLHARBOR 4841"
+    },
+    {
+      "id": "SYN-B-0026",
+      "date": "2026-06-04",
+      "amount_cents": -27193,
+      "description": "PARCELFOX 1141"
+    },
+    {
+      "id": "SYN-B-0027",
+      "date": "2026-06-04",
+      "amount_cents": -40223,
+      "description": "POS HAPPY PET MEDIA 5537"
+    },
+    {
+      "id": "SYN-B-0028",
+      "date": "2026-06-05",
+      "amount_cents": -16118,
+      "description": "CLEARBROOK WATER 3979"
+    },
+    {
+      "id": "SYN-B-0029",
+      "date": "2026-06-05",
+      "amount_cents": -6876,
+      "description": "REDWOOD KITCHEN SUPPLIES 9405"
+    },
+    {
+      "id": "SYN-B-0030",
+      "date": "2026-06-05",
+      "amount_cents": -5860,
+      "description": "ACH PAPERTRAIL SUPPLY 5373"
+    },
+    {
+      "id": "SYN-B-0031",
+      "date": "2026-06-05",
+      "amount_cents": 585634,
+      "description": "FINCH ALDER CUSTOMER PMT 2396"
+    },
+    {
+      "id": "SYN-B-0032",
+      "date": "2026-06-05",
+      "amount_cents": -50737,
+      "description": "PIXELKILN 2832"
+    },
+    {
+      "id": "SYN-B-0033",
+      "date": "2026-06-05",
+      "amount_cents": -9865,
+      "description": "PARCELFOX 6845"
+    },
+    {
+      "id": "SYN-B-0034",
+      "date": "2026-06-05",
+      "amount_cents": -18681,
+      "description": "TELLWAVE 9701"
+    },
+    {
+      "id": "SYN-B-0035",
+      "date": "2026-06-05",
+      "amount_cents": -16856,
+      "description": "POS FIBERLANE 2956"
+    },
+    {
+      "id": "SYN-B-0036",
+      "date": "2026-06-06",
+      "amount_cents": -184400,
+      "description": "POS BRIGHTBOARD MEDIA 3820"
+    },
+    {
+      "id": "SYN-B-0037",
+      "date": "2026-06-06",
+      "amount_cents": -15109,
+      "description": "ACH COSTWELL WHSE 9839"
+    },
+    {
+      "id": "SYN-B-0038",
+      "date": "2026-06-06",
+      "amount_cents": -12536,
+      "description": "ACH ZENFIT GYM 8646"
+    },
+    {
+      "id": "SYN-B-0039",
+      "date": "2026-06-06",
+      "amount_cents": -675,
+      "description": "VOLTGRID EV CHARGING 9541"
+    },
+    {
+      "id": "SYN-B-0040",
+      "date": "2026-06-06",
+      "amount_cents": -16901,
+      "description": "BAZAARLY MKTPLACE 2974"
+    },
+    {
+      "id": "SYN-B-0041",
+      "date": "2026-06-06",
+      "amount_cents": -52168,
+      "description": "ACH MERIDIAN DENTAL PLAN 2340"
+    },
+    {
+      "id": "SYN-B-0042",
+      "date": "2026-06-06",
+      "amount_cents": -40325,
+      "description": "CHECK 7536"
+    },
+    {
+      "id": "SYN-B-0043",
+      "date": "2026-06-06",
+      "amount_cents": -338040,
+      "description": "ACH TAMSIN OKORO 6545"
+    },
+    {
+      "id": "SYN-B-0044",
+      "date": "2026-06-06",
+      "amount_cents": -43732,
+      "description": "POS HAPPY PET MEDIA 3458"
+    },
+    {
+      "id": "SYN-B-0045",
+      "date": "2026-06-06",
+      "amount_cents": 478733,
+      "description": "FINCH ALDER CUSTOMER PMT 1691"
+    },
+    {
+      "id": "SYN-B-0046",
+      "date": "2026-06-06",
+      "amount_cents": -23188,
+      "description": "CLEARBROOK WATER 5715"
+    },
+    {
+      "id": "SYN-B-0047",
+      "date": "2026-06-06",
+      "amount_cents": -28777,
+      "description": "PARCELFOX 6263"
+    },
+    {
+      "id": "SYN-B-0048",
+      "date": "2026-06-06",
+      "amount_cents": -45340,
+      "description": "ACH PIXELKILN 1646"
+    },
+    {
+      "id": "SYN-B-0049",
+      "date": "2026-06-07",
+      "amount_cents": -157335,
+      "description": "CHECK 7638"
+    },
+    {
+      "id": "SYN-B-0050",
+      "date": "2026-06-07",
+      "amount_cents": -5860,
+      "description": "POS PAPERTRAIL SUPPLY 5307"
+    },
+    {
+      "id": "SYN-B-0051",
+      "date": "2026-06-07",
+      "amount_cents": -5379,
+      "description": "LITTLE SPROUTS DAYCARE 2800"
+    },
+    {
+      "id": "SYN-B-0052",
+      "date": "2026-06-07",
+      "amount_cents": -29833,
+      "description": "POS STREAMNEST 9919"
+    },
+    {
+      "id": "SYN-B-0053",
+      "date": "2026-06-07",
+      "amount_cents": -685975,
+      "description": "POS PAYROLLA 2022"
+    },
+    {
+      "id": "SYN-B-0054",
+      "date": "2026-06-07",
+      "amount_cents": -36880,
+      "description": "COSTWELL WHSE 8205"
+    },
+    {
+      "id": "SYN-B-0055",
+      "date": "2026-06-07",
+      "amount_cents": -28720,
+      "description": "ACH PAPERTRAIL SUPPLY 2233"
+    },
+    {
+      "id": "SYN-B-0056",
+      "date": "2026-06-07",
+      "amount_cents": -43704,
+      "description": "ACH HALCYON FREIGHT 6114"
+    },
+    {
+      "id": "SYN-B-0057",
+      "date": "2026-06-07",
+      "amount_cents": -7948,
+      "description": "DESKMART 4625"
+    },
+    {
+      "id": "SYN-B-0058",
+      "date": "2026-06-07",
+      "amount_cents": -51701,
+      "description": "ACH HALCYON FREIGHT 7617"
+    },
+    {
+      "id": "SYN-B-0059",
+      "date": "2026-06-07",
+      "amount_cents": -8187,
+      "description": "ACH PARCELFOX 7626"
+    },
+    {
+      "id": "SYN-B-0060",
+      "date": "2026-06-07",
+      "amount_cents": -52336,
+      "description": "POS HAPPY PET MEDIA 6409"
+    },
+    {
+      "id": "SYN-B-0061",
+      "date": "2026-06-07",
+      "amount_cents": -2236,
+      "description": "WIRE TRANSFER FEE 8019"
+    },
+    {
+      "id": "SYN-B-0062",
+      "date": "2026-06-08",
+      "amount_cents": -49169,
+      "description": "ACH SKILLHARBOR 7171"
+    },
+    {
+      "id": "SYN-B-0063",
+      "date": "2026-06-08",
+      "amount_cents": -34808,
+      "description": "ACH STACKFORGE 4828"
+    },
+    {
+      "id": "SYN-B-0064",
+      "date": "2026-06-08",
+      "amount_cents": -5057,
+      "description": "OMNIRIDE 4442"
+    },
+    {
+      "id": "SYN-B-0065",
+      "date": "2026-06-08",
+      "amount_cents": -26815,
+      "description": "POS HAPPY PET MEDIA 3278"
+    },
+    {
+      "id": "SYN-B-0066",
+      "date": "2026-06-08",
+      "amount_cents": -585596,
+      "description": "KEYSTONE PROPERTY 2440"
+    },
+    {
+      "id": "SYN-B-0067",
+      "date": "2026-06-08",
+      "amount_cents": -344453,
+      "description": "KEYSTONE PROPERTY 7235"
+    },
+    {
+      "id": "SYN-B-0068",
+      "date": "2026-06-08",
+      "amount_cents": 241355,
+      "description": "FINCH ALDER CUSTOMER PMT 5262"
+    },
+    {
+      "id": "SYN-B-0069",
+      "date": "2026-06-08",
+      "amount_cents": -5864,
+      "description": "PAPERTRAIL SUPPLY 6362"
+    },
+    {
+      "id": "SYN-B-0070",
+      "date": "2026-06-08",
+      "amount_cents": -167909,
+      "description": "NORTHWIND CLD SVC 4556"
+    },
+    {
+      "id": "SYN-B-0071",
+      "date": "2026-06-08",
+      "amount_cents": -34674,
+      "description": "SKILLHARBOR 8050"
+    },
+    {
+      "id": "SYN-B-0072",
+      "date": "2026-06-09",
+      "amount_cents": -37392,
+      "description": "BAZAARLY MKTPLACE 1453"
+    },
+    {
+      "id": "SYN-B-0073",
+      "date": "2026-06-09",
+      "amount_cents": -51216,
+      "description": "VOLTGRID 6827"
+    },
+    {
+      "id": "SYN-B-0074",
+      "date": "2026-06-09",
+      "amount_cents": -6599,
+      "description": "ACH TELLWAVE 5277"
+    },
+    {
+      "id": "SYN-B-0075",
+      "date": "2026-06-09",
+      "amount_cents": -6435,
+      "description": "ACH VOLTGRID EV CHARGING 1709"
+    },
+    {
+      "id": "SYN-B-0076",
+      "date": "2026-06-09",
+      "amount_cents": -158424,
+      "description": "ACH DEBIT MISC 7485"
+    },
+    {
+      "id": "SYN-B-0077",
+      "date": "2026-06-09",
+      "amount_cents": -457793,
+      "description": "TAMSIN OKORO 9898"
+    },
+    {
+      "id": "SYN-B-0078",
+      "date": "2026-06-09",
+      "amount_cents": -31488,
+      "description": "DESKMART 3187"
+    },
+    {
+      "id": "SYN-B-0079",
+      "date": "2026-06-09",
+      "amount_cents": -13291,
+      "description": "VOLTGRID EV CHARGING 7250"
+    },
+    {
+      "id": "SYN-B-0080",
+      "date": "2026-06-09",
+      "amount_cents": -22952,
+      "description": "RAILHOP 1288"
+    },
+    {
+      "id": "SYN-B-0081",
+      "date": "2026-06-09",
+      "amount_cents": -23884,
+      "description": "POS DESKMART 6078"
+    },
+    {
+      "id": "SYN-B-0082",
+      "date": "2026-06-09",
+      "amount_cents": -308104,
+      "description": "KEYSTONE PROPERTY 9644"
+    },
+    {
+      "id": "SYN-B-0083",
+      "date": "2026-06-09",
+      "amount_cents": -11649,
+      "description": "ACH TASKLOOM 8183"
+    },
+    {
+      "id": "SYN-B-0084",
+      "date": "2026-06-09",
+      "amount_cents": -16626,
+      "description": "POS OLIVE BRANCH BISTRO 7563"
+    },
+    {
+      "id": "SYN-B-0085",
+      "date": "2026-06-09",
+      "amount_cents": -71725,
+      "description": "POS BAZAARLY MKTPLACE 4889"
+    },
+    {
+      "id": "SYN-B-0086",
+      "date": "2026-06-10",
+      "amount_cents": -16938,
+      "description": "POS PAPERTRAIL SUPPLY 6272"
+    },
+    {
+      "id": "SYN-B-0087",
+      "date": "2026-06-10",
+      "amount_cents": -176045,
+      "description": "HARTWELL ACCTG 2979"
+    },
+    {
+      "id": "SYN-B-0088",
+      "date": "2026-06-10",
+      "amount_cents": -50788,
+      "description": "POS VOLTGRID 4762"
+    },
+    {
+      "id": "SYN-B-0089",
+      "date": "2026-06-10",
+      "amount_cents": -3996,
+      "description": "POS FUELSTOP 5570"
+    },
+    {
+      "id": "SYN-B-0090",
+      "date": "2026-06-10",
+      "amount_cents": 614224,
+      "description": "ACH QUARRY LANE BAKERY CUSTOMER PMT 4410"
+    },
+    {
+      "id": "SYN-B-0091",
+      "date": "2026-06-10",
+      "amount_cents": -95022,
+      "description": "SHIELDPOINT 4014"
+    },
+    {
+      "id": "SYN-B-0092",
+      "date": "2026-06-10",
+      "amount_cents": -2954,
+      "description": "MONTHLY SERVICE FEE 6578"
+    },
+    {
+      "id": "SYN-B-0093",
+      "date": "2026-06-10",
+      "amount_cents": -380072,
+      "description": "KEYSTONE PROPERTY 6697"
+    },
+    {
+      "id": "SYN-B-0094",
+      "date": "2026-06-10",
+      "amount_cents": -12351,
+      "description": "ACH PAWSOME PET CLINIC 8160"
+    },
+    {
+      "id": "SYN-B-0095",
+      "date": "2026-06-10",
+      "amount_cents": -6435,
+      "description": "VOLTGRID EV CHARGING 8399"
+    },
+    {
+      "id": "SYN-B-0096",
+      "date": "2026-06-10",
+      "amount_cents": -147719,
+      "description": "LUMEN CONSULTING 3703"
+    },
+    {
+      "id": "SYN-B-0097",
+      "date": "2026-06-10",
+      "amount_cents": -20608,
+      "description": "ZENFIT GYM 2111"
+    },
+    {
+      "id": "SYN-B-0098",
+      "date": "2026-06-10",
+      "amount_cents": 541598,
+      "description": "QUARRY LANE BAKERY CUSTOMER PMT 6495"
+    },
+    {
+      "id": "SYN-B-0099",
+      "date": "2026-06-10",
+      "amount_cents": -46354,
+      "description": "PIXELKILN 7124"
+    },
+    {
+      "id": "SYN-B-0100",
+      "date": "2026-06-10",
+      "amount_cents": -8672,
+      "description": "POS PARCELFOX 6478"
+    },
+    {
+      "id": "SYN-B-0101",
+      "date": "2026-06-11",
+      "amount_cents": -36525,
+      "description": "ACH STACKFORGE 1680"
+    },
+    {
+      "id": "SYN-B-0102",
+      "date": "2026-06-11",
+      "amount_cents": -4148,
+      "description": "OMNIRIDE 5053"
+    },
+    {
+      "id": "SYN-B-0103",
+      "date": "2026-06-11",
+      "amount_cents": -20780,
+      "description": "PAPERTRAIL SUPPLY 7607"
+    },
+    {
+      "id": "SYN-B-0104",
+      "date": "2026-06-11",
+      "amount_cents": -8894,
+      "description": "GOLDEN SPOON DINER 2729"
+    },
+    {
+      "id": "SYN-B-0105",
+      "date": "2026-06-11",
+      "amount_cents": -684,
+      "description": "ACH MONTHLY SERVICE FEE 7207"
+    },
+    {
+      "id": "SYN-B-0106",
+      "date": "2026-06-11",
+      "amount_cents": -14554,
+      "description": "STACKFORGE 7346"
+    },
+    {
+      "id": "SYN-B-0107",
+      "date": "2026-06-11",
+      "amount_cents": -72374,
+      "description": "ACH STACKFORGE 9079"
+    },
+    {
+      "id": "SYN-B-0108",
+      "date": "2026-06-11",
+      "amount_cents": -2714,
+      "description": "POS PIXELKILN 5872"
+    },
+    {
+      "id": "SYN-B-0109",
+      "date": "2026-06-11",
+      "amount_cents": -176,
+      "description": "ACH WIRE TRANSFER FEE 3715"
+    },
+    {
+      "id": "SYN-B-0110",
+      "date": "2026-06-11",
+      "amount_cents": -14877,
+      "description": "ACH CLOUDBERRY 1519"
+    },
+    {
+      "id": "SYN-B-0111",
+      "date": "2026-06-11",
+      "amount_cents": -44483,
+      "description": "POS VOLTGRID 5571"
+    },
+    {
+      "id": "SYN-B-0112",
+      "date": "2026-06-11",
+      "amount_cents": -61810,
+      "description": "NORTHWIND CLD SVC 3475"
+    },
+    {
+      "id": "SYN-B-0113",
+      "date": "2026-06-11",
+      "amount_cents": -87884,
+      "description": "BAZAARLY MKTPLACE 3209"
+    },
+    {
+      "id": "SYN-B-0114",
+      "date": "2026-06-12",
+      "amount_cents": -68962,
+      "description": "POS STACKFORGE 7254"
+    },
+    {
+      "id": "SYN-B-0115",
+      "date": "2026-06-12",
+      "amount_cents": -18849,
+      "description": "POS PIXELKILN 1282"
+    },
+    {
+      "id": "SYN-B-0116",
+      "date": "2026-06-12",
+      "amount_cents": -28796,
+      "description": "BAZAARLY MKTPLACE 6552"
+    },
+    {
+      "id": "SYN-B-0117",
+      "date": "2026-06-12",
+      "amount_cents": -30957,
+      "description": "CLOUDBERRY 2115"
+    },
+    {
+      "id": "SYN-B-0118",
+      "date": "2026-06-12",
+      "amount_cents": -95022,
+      "description": "SHIELDPOINT 8310"
+    },
+    {
+      "id": "SYN-B-0119",
+      "date": "2026-06-12",
+      "amount_cents": -5566,
+      "description": "ACH OLIVE BRANCH BISTRO 5256"
+    },
+    {
+      "id": "SYN-B-0120",
+      "date": "2026-06-12",
+      "amount_cents": 286726,
+      "description": "POS HARBORLIGHT STUDIOS CUSTOMER PMT 3135"
+    },
+    {
+      "id": "SYN-B-0121",
+      "date": "2026-06-12",
+      "amount_cents": -4551,
+      "description": "OLIVE BRANCH BISTRO 5878"
+    },
+    {
+      "id": "SYN-B-0122",
+      "date": "2026-06-12",
+      "amount_cents": -44483,
+      "description": "VOLTGRID 7760"
+    },
+    {
+      "id": "SYN-B-0123",
+      "date": "2026-06-12",
+      "amount_cents": -11904,
+      "description": "FUELSTOP 5389"
+    },
+    {
+      "id": "SYN-B-0124",
+      "date": "2026-06-12",
+      "amount_cents": -337002,
+      "description": "KEYSTONE PROPERTY 5349"
+    },
+    {
+      "id": "SYN-B-0125",
+      "date": "2026-06-12",
+      "amount_cents": -125948,
+      "description": "SHIELDPOINT 4716"
+    },
+    {
+      "id": "SYN-B-0126",
+      "date": "2026-06-12",
+      "amount_cents": -68951,
+      "description": "BAZAARLY MKTPLACE 4879"
+    },
+    {
+      "id": "SYN-B-0127",
+      "date": "2026-06-12",
+      "amount_cents": -26191,
+      "description": "MERIDIAN DENTAL PLAN 1993"
+    },
+    {
+      "id": "SYN-B-0128",
+      "date": "2026-06-13",
+      "amount_cents": 477687,
+      "description": "HARBORLIGHT STUDIOS CUSTOMER PMT 8017"
+    },
+    {
+      "id": "SYN-B-0129",
+      "date": "2026-06-13",
+      "amount_cents": 409261,
+      "description": "POS FINCH ALDER CUSTOMER PMT 1616"
+    },
+    {
+      "id": "SYN-B-0130",
+      "date": "2026-06-13",
+      "amount_cents": -5664,
+      "description": "STACKFORGE 3084"
+    },
+    {
+      "id": "SYN-B-0131",
+      "date": "2026-06-13",
+      "amount_cents": -1024610,
+      "description": "PAYROLLA 2415"
+    },
+    {
+      "id": "SYN-B-0132",
+      "date": "2026-06-13",
+      "amount_cents": -1136,
+      "description": "CORNER CAFE 5391"
+    },
+    {
+      "id": "SYN-B-0133",
+      "date": "2026-06-13",
+      "amount_cents": -14983,
+      "description": "POS PIXELKILN 4687"
+    },
+    {
+      "id": "SYN-B-0134",
+      "date": "2026-06-13",
+      "amount_cents": -18689,
+      "description": "OLIVE BRANCH BISTRO 1376"
+    },
+    {
+      "id": "SYN-B-0135",
+      "date": "2026-06-13",
+      "amount_cents": -5602,
+      "description": "FUELSTOP 3803"
+    },
+    {
+      "id": "SYN-B-0136",
+      "date": "2026-06-13",
+      "amount_cents": -193588,
+      "description": "POS NORTHWIND CLD SVC 5521"
+    },
+    {
+      "id": "SYN-B-0137",
+      "date": "2026-06-14",
+      "amount_cents": -17889,
+      "description": "ACH CLEARBROOK WATER 7653"
+    },
+    {
+      "id": "SYN-B-0138",
+      "date": "2026-06-14",
+      "amount_cents": -27322,
+      "description": "ACH SKILLHARBOR 8527"
+    },
+    {
+      "id": "SYN-B-0139",
+      "date": "2026-06-14",
+      "amount_cents": -2683,
+      "description": "ACH WIRE TRANSFER FEE 3381"
+    },
+    {
+      "id": "SYN-B-0140",
+      "date": "2026-06-14",
+      "amount_cents": -5227,
+      "description": "ACH FERROPOST 9339"
+    },
+    {
+      "id": "SYN-B-0141",
+      "date": "2026-06-14",
+      "amount_cents": -84011,
+      "description": "POS SHIELDPOINT 4121"
+    },
+    {
+      "id": "SYN-B-0142",
+      "date": "2026-06-14",
+      "amount_cents": 898112,
+      "description": "QUARRY LANE BAKERY CUSTOMER PMT 8998"
+    },
+    {
+      "id": "SYN-B-0143",
+      "date": "2026-06-14",
+      "amount_cents": -133966,
+      "description": "POS LUMEN CONSULTING 5598"
+    },
+    {
+      "id": "SYN-B-0144",
+      "date": "2026-06-14",
+      "amount_cents": -11744,
+      "description": "REDWOOD KITCHEN SUPPLIES 5921"
+    },
+    {
+      "id": "SYN-B-0145",
+      "date": "2026-06-14",
+      "amount_cents": -2904,
+      "description": "ACH CORNER CAFE 6781"
+    },
+    {
+      "id": "SYN-B-0146",
+      "date": "2026-06-14",
+      "amount_cents": -23978,
+      "description": "ACH PAPERTRAIL SUPPLY 6309"
+    },
+    {
+      "id": "SYN-B-0147",
+      "date": "2026-06-14",
+      "amount_cents": -56804,
+      "description": "STACKFORGE 9208"
+    },
+    {
+      "id": "SYN-B-0148",
+      "date": "2026-06-15",
+      "amount_cents": -26972,
+      "description": "POS SKILLHARBOR 2035"
+    },
+    {
+      "id": "SYN-B-0149",
+      "date": "2026-06-15",
+      "amount_cents": -3254,
+      "description": "PAWSOME PET CLINIC 7121"
+    },
+    {
+      "id": "SYN-B-0150",
+      "date": "2026-06-15",
+      "amount_cents": -5276,
+      "description": "CLOUDBERRY 4825"
+    },
+    {
+      "id": "SYN-B-0151",
+      "date": "2026-06-15",
+      "amount_cents": -75163,
+      "description": "STACKFORGE 4251"
+    },
+    {
+      "id": "SYN-B-0152",
+      "date": "2026-06-15",
+      "amount_cents": -16685,
+      "description": "LEDGERLEAF 4499"
+    },
+    {
+      "id": "SYN-B-0153",
+      "date": "2026-06-15",
+      "amount_cents": -496046,
+      "description": "PAYROLLA 4772"
+    },
+    {
+      "id": "SYN-B-0154",
+      "date": "2026-06-15",
+      "amount_cents": -11694,
+      "description": "BAZAARLY MKTPLACE 9628"
+    },
+    {
+      "id": "SYN-B-0155",
+      "date": "2026-06-15",
+      "amount_cents": -9979,
+      "description": "FERROPOST 4275"
+    },
+    {
+      "id": "SYN-B-0156",
+      "date": "2026-06-15",
+      "amount_cents": -36364,
+      "description": "ACH COSTWELL WHSE 2322"
+    },
+    {
+      "id": "SYN-B-0157",
+      "date": "2026-06-15",
+      "amount_cents": -54332,
+      "description": "SKILLHARBOR 6161"
+    },
+    {
+      "id": "SYN-B-0158",
+      "date": "2026-06-15",
+      "amount_cents": -28573,
+      "description": "PAPERTRAIL SUPPLY 4741"
+    },
+    {
+      "id": "SYN-B-0159",
+      "date": "2026-06-15",
+      "amount_cents": 383074,
+      "description": "HARBORLIGHT STUDIOS CUSTOMER PMT 2668"
+    },
+    {
+      "id": "SYN-B-0160",
+      "date": "2026-06-15",
+      "amount_cents": -47361,
+      "description": "CLOUDBERRY 2228"
+    },
+    {
+      "id": "SYN-B-0161",
+      "date": "2026-06-15",
+      "amount_cents": -23373,
+      "description": "ACH RAILHOP 1044"
+    },
+    {
+      "id": "SYN-B-0162",
+      "date": "2026-06-16",
+      "amount_cents": -15350,
+      "description": "POS OLIVE BRANCH BISTRO 8259"
+    },
+    {
+      "id": "SYN-B-0163",
+      "date": "2026-06-16",
+      "amount_cents": -3710,
+      "description": "OLIVE BRANCH BISTRO 5209"
+    },
+    {
+      "id": "SYN-B-0164",
+      "date": "2026-06-16",
+      "amount_cents": -7479,
+      "description": "ACH FUELSTOP 5664"
+    },
+    {
+      "id": "SYN-B-0165",
+      "date": "2026-06-16",
+      "amount_cents": -33286,
+      "description": "ACH MERIDIAN AIR 7230"
+    },
+    {
+      "id": "SYN-B-0166",
+      "date": "2026-06-16",
+      "amount_cents": -6652,
+      "description": "POS PAPERTRAIL SUPPLY 3117"
+    },
+    {
+      "id": "SYN-B-0167",
+      "date": "2026-06-16",
+      "amount_cents": -42948,
+      "description": "FUELSTOP 4996"
+    },
+    {
+      "id": "SYN-B-0168",
+      "date": "2026-06-16",
+      "amount_cents": -22609,
+      "description": "LITTLE SPROUTS DAYCARE 5837"
+    },
+    {
+      "id": "SYN-B-0169",
+      "date": "2026-06-16",
+      "amount_cents": -5830,
+      "description": "CLOUDBERRY 6350"
+    },
+    {
+      "id": "SYN-B-0170",
+      "date": "2026-06-16",
+      "amount_cents": -24927,
+      "description": "POS PARCELFOX 9334"
+    },
+    {
+      "id": "SYN-B-0171",
+      "date": "2026-06-16",
+      "amount_cents": -414444,
+      "description": "ACH COUNTER WITHDRAWAL 5616"
+    },
+    {
+      "id": "SYN-B-0172",
+      "date": "2026-06-16",
+      "amount_cents": -183957,
+      "description": "TAMSIN OKORO 3751"
+    },
+    {
+      "id": "SYN-B-0173",
+      "date": "2026-06-17",
+      "amount_cents": -183451,
+      "description": "BRIGHTBOARD MEDIA 3840"
+    },
+    {
+      "id": "SYN-B-0174",
+      "date": "2026-06-17",
+      "amount_cents": -3500,
+      "description": "MONTHLY SERVICE FEE 6841"
+    },
+    {
+      "id": "SYN-B-0175",
+      "date": "2026-06-17",
+      "amount_cents": -56804,
+      "description": "POS STACKFORGE 4719"
+    },
+    {
+      "id": "SYN-B-0176",
+      "date": "2026-06-17",
+      "amount_cents": -13821,
+      "description": "POS SKILLHARBOR 1262"
+    },
+    {
+      "id": "SYN-B-0177",
+      "date": "2026-06-17",
+      "amount_cents": -10099,
+      "description": "ACH FIBERLANE 6366"
+    },
+    {
+      "id": "SYN-B-0178",
+      "date": "2026-06-17",
+      "amount_cents": -6652,
+      "description": "POS PAPERTRAIL SUPPLY 7134"
+    },
+    {
+      "id": "SYN-B-0179",
+      "date": "2026-06-17",
+      "amount_cents": -412380,
+      "description": "ACH SHIELDPOINT 6454"
+    },
+    {
+      "id": "SYN-B-0180",
+      "date": "2026-06-17",
+      "amount_cents": -10315,
+      "description": "POS CLEARBROOK WATER 3869"
+    },
+    {
+      "id": "SYN-B-0181",
+      "date": "2026-06-17",
+      "amount_cents": -33286,
+      "description": "MERIDIAN AIR 7685"
+    },
+    {
+      "id": "SYN-B-0182",
+      "date": "2026-06-17",
+      "amount_cents": -167887,
+      "description": "POS HARTWELL ACCTG 9412"
+    },
+    {
+      "id": "SYN-B-0183",
+      "date": "2026-06-18",
+      "amount_cents": -14624,
+      "description": "RAILHOP 1565"
+    },
+    {
+      "id": "SYN-B-0184",
+      "date": "2026-06-18",
+      "amount_cents": -14721,
+      "description": "STREAMNEST 5588"
+    },
+    {
+      "id": "SYN-B-0185",
+      "date": "2026-06-18",
+      "amount_cents": -24927,
+      "description": "PARCELFOX 7062"
+    },
+    {
+      "id": "SYN-B-0186",
+      "date": "2026-06-18",
+      "amount_cents": -14038,
+      "description": "NORTHWIND CLD SVC 6301"
+    },
+    {
+      "id": "SYN-B-0187",
+      "date": "2026-06-18",
+      "amount_cents": 210478,
+      "description": "HARBORLIGHT STUDIOS CUSTOMER PMT 5416"
+    },
+    {
+      "id": "SYN-B-0188",
+      "date": "2026-06-18",
+      "amount_cents": -18583,
+      "description": "LEDGERLEAF 1781"
+    },
+    {
+      "id": "SYN-B-0189",
+      "date": "2026-06-18",
+      "amount_cents": 4460,
+      "description": "INTEREST PAYMENT 6766"
+    },
+    {
+      "id": "SYN-B-0190",
+      "date": "2026-06-18",
+      "amount_cents": -2939,
+      "description": "OLIVE BRANCH BISTRO 9680"
+    },
+    {
+      "id": "SYN-B-0191",
+      "date": "2026-06-18",
+      "amount_cents": -38829,
+      "description": "POS COSTWELL WHSE 6090"
+    },
+    {
+      "id": "SYN-B-0192",
+      "date": "2026-06-18",
+      "amount_cents": -14383,
+      "description": "ACH STAYLOFT HOTELS 3692"
+    },
+    {
+      "id": "SYN-B-0193",
+      "date": "2026-06-18",
+      "amount_cents": -178080,
+      "description": "HARTWELL ACCTG 9127"
+    },
+    {
+      "id": "SYN-B-0194",
+      "date": "2026-06-18",
+      "amount_cents": -71022,
+      "description": "HALCYON FREIGHT 8314"
+    },
+    {
+      "id": "SYN-B-0195",
+      "date": "2026-06-18",
+      "amount_cents": -131642,
+      "description": "SHIELDPOINT 6336"
+    },
+    {
+      "id": "SYN-B-0196",
+      "date": "2026-06-19",
+      "amount_cents": -69497,
+      "description": "POS BAZAARLY MKTPLACE 2574"
+    },
+    {
+      "id": "SYN-B-0197",
+      "date": "2026-06-19",
+      "amount_cents": -17138,
+      "description": "ACH CLEARBROOK WATER 9635"
+    },
+    {
+      "id": "SYN-B-0198",
+      "date": "2026-06-19",
+      "amount_cents": -115579,
+      "description": "POS ADSPARK 2123"
+    },
+    {
+      "id": "SYN-B-0199",
+      "date": "2026-06-19",
+      "amount_cents": -68526,
+      "description": "ACH STACKFORGE 9880"
+    },
+    {
+      "id": "SYN-B-0200",
+      "date": "2026-06-19",
+      "amount_cents": -71343,
+      "description": "STAYLOFT HOTELS 4839"
+    },
+    {
+      "id": "SYN-B-0201",
+      "date": "2026-06-19",
+      "amount_cents": -72310,
+      "description": "ACH BRIGHTBOARD MEDIA 5727"
+    },
+    {
+      "id": "SYN-B-0202",
+      "date": "2026-06-19",
+      "amount_cents": -21456,
+      "description": "ACH COSTWELL WHSE 6753"
+    },
+    {
+      "id": "SYN-B-0203",
+      "date": "2026-06-19",
+      "amount_cents": -167887,
+      "description": "HARTWELL ACCTG 5158"
+    },
+    {
+      "id": "SYN-B-0204",
+      "date": "2026-06-19",
+      "amount_cents": -2785,
+      "description": "POS FERROPOST 7493"
+    },
+    {
+      "id": "SYN-B-0205",
+      "date": "2026-06-19",
+      "amount_cents": -15152,
+      "description": "POS PAPERTRAIL SUPPLY 2862"
+    },
+    {
+      "id": "SYN-B-0206",
+      "date": "2026-06-19",
+      "amount_cents": -120480,
+      "description": "POS JUNIPER VALE 9131"
+    },
+    {
+      "id": "SYN-B-0207",
+      "date": "2026-06-20",
+      "amount_cents": -49097,
+      "description": "POS VOLTGRID 4766"
+    },
+    {
+      "id": "SYN-B-0208",
+      "date": "2026-06-20",
+      "amount_cents": -47278,
+      "description": "HALCYON FREIGHT 8771"
+    },
+    {
+      "id": "SYN-B-0209",
+      "date": "2026-06-20",
+      "amount_cents": -128183,
+      "description": "COUNTER WITHDRAWAL 1344"
+    },
+    {
+      "id": "SYN-B-0210",
+      "date": "2026-06-20",
+      "amount_cents": -12704,
+      "description": "OLIVE BRANCH BISTRO 3548"
+    },
+    {
+      "id": "SYN-B-0211",
+      "date": "2026-06-20",
+      "amount_cents": -83861,
+      "description": "ACH BAZAARLY MKTPLACE 1275"
+    },
+    {
+      "id": "SYN-B-0212",
+      "date": "2026-06-20",
+      "amount_cents": -5402,
+      "description": "OLIVE BRANCH BISTRO 9685"
+    },
+    {
+      "id": "SYN-B-0213",
+      "date": "2026-06-20",
+      "amount_cents": -31089,
+      "description": "ACH ADSPARK 9020"
+    },
+    {
+      "id": "SYN-B-0214",
+      "date": "2026-06-20",
+      "amount_cents": -14383,
+      "description": "STAYLOFT HOTELS 7789"
+    },
+    {
+      "id": "SYN-B-0215",
+      "date": "2026-06-20",
+      "amount_cents": -9453,
+      "description": "ACH VOLTGRID EV CHARGING 2773"
+    },
+    {
+      "id": "SYN-B-0216",
+      "date": "2026-06-21",
+      "amount_cents": -17029,
+      "description": "POS TASKLOOM 1285"
+    },
+    {
+      "id": "SYN-B-0217",
+      "date": "2026-06-21",
+      "amount_cents": -59525,
+      "description": "ACH HALCYON FREIGHT 3112"
+    },
+    {
+      "id": "SYN-B-0218",
+      "date": "2026-06-21",
+      "amount_cents": -242941,
+      "description": "POS JUNIPER VALE 3251"
+    },
+    {
+      "id": "SYN-B-0219",
+      "date": "2026-06-21",
+      "amount_cents": -79716,
+      "description": "HAPPY PET MEDIA 9772"
+    },
+    {
+      "id": "SYN-B-0220",
+      "date": "2026-06-21",
+      "amount_cents": -3355,
+      "description": "ACH FUELSTOP 8137"
+    },
+    {
+      "id": "SYN-B-0221",
+      "date": "2026-06-21",
+      "amount_cents": -89975,
+      "description": "HAPPY PET MEDIA 9374"
+    },
+    {
+      "id": "SYN-B-0222",
+      "date": "2026-06-21",
+      "amount_cents": -120480,
+      "description": "ACH JUNIPER VALE 6690"
+    },
+    {
+      "id": "SYN-B-0223",
+      "date": "2026-06-21",
+      "amount_cents": -2420,
+      "description": "GOLDEN SPOON DINER 9633"
+    },
+    {
+      "id": "SYN-B-0224",
+      "date": "2026-06-21",
+      "amount_cents": -23059,
+      "description": "ACH RAILHOP 9086"
+    },
+    {
+      "id": "SYN-B-0225",
+      "date": "2026-06-21",
+      "amount_cents": 3114,
+      "description": "ACH INTEREST PAYMENT 7277"
+    },
+    {
+      "id": "SYN-B-0226",
+      "date": "2026-06-21",
+      "amount_cents": -16237,
+      "description": "CLEARBROOK WATER 2584"
+    },
+    {
+      "id": "SYN-B-0227",
+      "date": "2026-06-21",
+      "amount_cents": -24564,
+      "description": "CLOUDBERRY 1156"
+    },
+    {
+      "id": "SYN-B-0228",
+      "date": "2026-06-21",
+      "amount_cents": -5742,
+      "description": "POS REDWOOD KITCHEN SUPPLIES 9552"
+    },
+    {
+      "id": "SYN-B-0229",
+      "date": "2026-06-22",
+      "amount_cents": -134844,
+      "description": "WIRE OUT REF 8838"
+    },
+    {
+      "id": "SYN-B-0230",
+      "date": "2026-06-22",
+      "amount_cents": -18554,
+      "description": "POS ZENFIT GYM 7890"
+    },
+    {
+      "id": "SYN-B-0231",
+      "date": "2026-06-22",
+      "amount_cents": -155540,
+      "description": "P2P TRANSFER 1939"
+    },
+    {
+      "id": "SYN-B-0232",
+      "date": "2026-06-22",
+      "amount_cents": -135563,
+      "description": "BRIGHTBOARD MEDIA 5011"
+    },
+    {
+      "id": "SYN-B-0233",
+      "date": "2026-06-22",
+      "amount_cents": -21192,
+      "description": "ACH FERROPOST 3672"
+    },
+    {
+      "id": "SYN-B-0234",
+      "date": "2026-06-22",
+      "amount_cents": -23059,
+      "description": "RAILHOP 8332"
+    },
+    {
+      "id": "SYN-B-0235",
+      "date": "2026-06-22",
+      "amount_cents": -20067,
+      "description": "POS PAWSOME PET CLINIC 3184"
+    },
+    {
+      "id": "SYN-B-0236",
+      "date": "2026-06-22",
+      "amount_cents": -2785,
+      "description": "ACH FERROPOST 9534"
+    },
+    {
+      "id": "SYN-B-0237",
+      "date": "2026-06-22",
+      "amount_cents": -291641,
+      "description": "POS LUMEN CONSULTING 4618"
+    },
+    {
+      "id": "SYN-B-0238",
+      "date": "2026-06-22",
+      "amount_cents": -20677,
+      "description": "OLIVE BRANCH BISTRO 7862"
+    },
+    {
+      "id": "SYN-B-0239",
+      "date": "2026-06-22",
+      "amount_cents": -3355,
+      "description": "POS FUELSTOP 6730"
+    },
+    {
+      "id": "SYN-B-0240",
+      "date": "2026-06-22",
+      "amount_cents": -14854,
+      "description": "CLEARBROOK WATER 4885"
+    },
+    {
+      "id": "SYN-B-0241",
+      "date": "2026-06-22",
+      "amount_cents": -29647,
+      "description": "POS SKILLHARBOR 9356"
+    },
+    {
+      "id": "SYN-B-0242",
+      "date": "2026-06-22",
+      "amount_cents": -44770,
+      "description": "ACH CLOUDBERRY 3009"
+    },
+    {
+      "id": "SYN-B-0243",
+      "date": "2026-06-22",
+      "amount_cents": -4205,
+      "description": "ACH OMNIRIDE 5369"
+    },
+    {
+      "id": "SYN-B-0244",
+      "date": "2026-06-22",
+      "amount_cents": -19310,
+      "description": "PIXELKILN 6333"
+    },
+    {
+      "id": "SYN-B-0245",
+      "date": "2026-06-22",
+      "amount_cents": -10899,
+      "description": "TASKLOOM 2688"
+    },
+    {
+      "id": "SYN-B-0246",
+      "date": "2026-06-22",
+      "amount_cents": -93658,
+      "description": "ACH NORTHWIND CLD SVC 7717"
+    },
+    {
+      "id": "SYN-B-0247",
+      "date": "2026-06-22",
+      "amount_cents": -11078,
+      "description": "ACH FUELSTOP 1044"
+    },
+    {
+      "id": "SYN-B-0248",
+      "date": "2026-06-23",
+      "amount_cents": -18416,
+      "description": "POS CLEARBROOK WATER 3382"
+    },
+    {
+      "id": "SYN-B-0249",
+      "date": "2026-06-23",
+      "amount_cents": -15078,
+      "description": "PAPERTRAIL SUPPLY 2179"
+    },
+    {
+      "id": "SYN-B-0250",
+      "date": "2026-06-23",
+      "amount_cents": -37877,
+      "description": "VOLTGRID 5916"
+    },
+    {
+      "id": "SYN-B-0251",
+      "date": "2026-06-23",
+      "amount_cents": -18566,
+      "description": "RAILHOP 2214"
+    },
+    {
+      "id": "SYN-B-0252",
+      "date": "2026-06-23",
+      "amount_cents": -63174,
+      "description": "MERIDIAN DENTAL PLAN 3406"
+    },
+    {
+      "id": "SYN-B-0253",
+      "date": "2026-06-23",
+      "amount_cents": -15575,
+      "description": "ACH VELVET THREAD 8417"
+    },
+    {
+      "id": "SYN-B-0254",
+      "date": "2026-06-23",
+      "amount_cents": -151706,
+      "description": "POS NORTHWIND CLD SVC 4051"
+    },
+    {
+      "id": "SYN-B-0255",
+      "date": "2026-06-23",
+      "amount_cents": -77774,
+      "description": "BAZAARLY MKTPLACE 2091"
+    },
+    {
+      "id": "SYN-B-0256",
+      "date": "2026-06-23",
+      "amount_cents": -16448,
+      "description": "GOLDEN SPOON DINER 6347"
+    },
+    {
+      "id": "SYN-B-0257",
+      "date": "2026-06-23",
+      "amount_cents": -3167,
+      "description": "RAILHOP 8160"
+    },
+    {
+      "id": "SYN-B-0258",
+      "date": "2026-06-23",
+      "amount_cents": 881378,
+      "description": "POS HARBORLIGHT STUDIOS CUSTOMER PMT 7634"
+    },
+    {
+      "id": "SYN-B-0259",
+      "date": "2026-06-23",
+      "amount_cents": -21169,
+      "description": "STAYLOFT HOTELS 1703"
+    },
+    {
+      "id": "SYN-B-0260",
+      "date": "2026-06-23",
+      "amount_cents": -18122,
+      "description": "POS COSTWELL WHSE 8307"
+    },
+    {
+      "id": "SYN-B-0261",
+      "date": "2026-06-23",
+      "amount_cents": -34859,
+      "description": "MERIDIAN DENTAL PLAN 2540"
+    },
+    {
+      "id": "SYN-B-0262",
+      "date": "2026-06-24",
+      "amount_cents": -3681,
+      "description": "ACH CORNER CAFE 3683"
+    },
+    {
+      "id": "SYN-B-0263",
+      "date": "2026-06-24",
+      "amount_cents": -6947,
+      "description": "RAILHOP 3253"
+    },
+    {
+      "id": "SYN-B-0264",
+      "date": "2026-06-24",
+      "amount_cents": -141159,
+      "description": "SHIELDPOINT 2440"
+    },
+    {
+      "id": "SYN-B-0265",
+      "date": "2026-06-24",
+      "amount_cents": -19014,
+      "description": "LEDGERLEAF 6450"
+    },
+    {
+      "id": "SYN-B-0266",
+      "date": "2026-06-24",
+      "amount_cents": -44831,
+      "description": "POS DESKMART 2992"
+    },
+    {
+      "id": "SYN-B-0267",
+      "date": "2026-06-24",
+      "amount_cents": -30730,
+      "description": "MERIDIAN AIR 3282"
+    },
+    {
+      "id": "SYN-B-0268",
+      "date": "2026-06-24",
+      "amount_cents": -83968,
+      "description": "MERIDIAN DENTAL PLAN 6311"
+    },
+    {
+      "id": "SYN-B-0269",
+      "date": "2026-06-24",
+      "amount_cents": -30317,
+      "description": "ACH VOLTGRID 6614"
+    },
+    {
+      "id": "SYN-B-0270",
+      "date": "2026-06-24",
+      "amount_cents": -23702,
+      "description": "ACH PIXELKILN 5858"
+    },
+    {
+      "id": "SYN-B-0271",
+      "date": "2026-06-24",
+      "amount_cents": -28047,
+      "description": "MERIDIAN AIR 2861"
+    },
+    {
+      "id": "SYN-B-0272",
+      "date": "2026-06-24",
+      "amount_cents": -28054,
+      "description": "STREAMNEST 3900"
+    },
+    {
+      "id": "SYN-B-0273",
+      "date": "2026-06-24",
+      "amount_cents": -2199,
+      "description": "OMNIRIDE 7455"
+    },
+    {
+      "id": "SYN-B-0274",
+      "date": "2026-06-24",
+      "amount_cents": -180394,
+      "description": "ACH HALCYON FREIGHT 6748"
+    },
+    {
+      "id": "SYN-B-0275",
+      "date": "2026-06-24",
+      "amount_cents": -352723,
+      "description": "NORTHWIND CLD SVC 6221"
+    },
+    {
+      "id": "SYN-B-0276",
+      "date": "2026-06-24",
+      "amount_cents": -13855,
+      "description": "POS FIBERLANE 8118"
+    },
+    {
+      "id": "SYN-B-0277",
+      "date": "2026-06-24",
+      "amount_cents": -2802038,
+      "description": "PAYROLLA 4456"
+    },
+    {
+      "id": "SYN-B-0278",
+      "date": "2026-06-25",
+      "amount_cents": -39310,
+      "description": "TELLWAVE 4397"
+    },
+    {
+      "id": "SYN-B-0279",
+      "date": "2026-06-25",
+      "amount_cents": -62370,
+      "description": "ACH STACKFORGE 2291"
+    },
+    {
+      "id": "SYN-B-0280",
+      "date": "2026-06-25",
+      "amount_cents": -28595,
+      "description": "POS VELVET THREAD 8801"
+    },
+    {
+      "id": "SYN-B-0281",
+      "date": "2026-06-25",
+      "amount_cents": -47582,
+      "description": "ACH BAZAARLY MKTPLACE 3204"
+    },
+    {
+      "id": "SYN-B-0282",
+      "date": "2026-06-25",
+      "amount_cents": -24726,
+      "description": "HAPPY PET MEDIA 9072"
+    },
+    {
+      "id": "SYN-B-0283",
+      "date": "2026-06-25",
+      "amount_cents": -5413,
+      "description": "LEDGERLEAF 9064"
+    },
+    {
+      "id": "SYN-B-0284",
+      "date": "2026-06-25",
+      "amount_cents": -319299,
+      "description": "LUMEN CONSULTING 7099"
+    },
+    {
+      "id": "SYN-B-0285",
+      "date": "2026-06-25",
+      "amount_cents": -36615,
+      "description": "POS COSTWELL WHSE 8544"
+    },
+    {
+      "id": "SYN-B-0286",
+      "date": "2026-06-25",
+      "amount_cents": 385214,
+      "description": "QUARRY LANE BAKERY CUSTOMER PMT 2045"
+    },
+    {
+      "id": "SYN-B-0287",
+      "date": "2026-06-25",
+      "amount_cents": -14429,
+      "description": "LITTLE SPROUTS DAYCARE 6091"
+    },
+    {
+      "id": "SYN-B-0288",
+      "date": "2026-06-25",
+      "amount_cents": -22335,
+      "description": "PIXELKILN 7500"
+    },
+    {
+      "id": "SYN-B-0289",
+      "date": "2026-06-25",
+      "amount_cents": -151706,
+      "description": "ACH NORTHWIND CLD SVC 4866"
+    },
+    {
+      "id": "SYN-B-0290",
+      "date": "2026-06-26",
+      "amount_cents": -79885,
+      "description": "STAYLOFT HOTELS 2870"
+    },
+    {
+      "id": "SYN-B-0291",
+      "date": "2026-06-26",
+      "amount_cents": -25497,
+      "description": "POS FIBERLANE 3157"
+    },
+    {
+      "id": "SYN-B-0292",
+      "date": "2026-06-26",
+      "amount_cents": -166739,
+      "description": "STAYLOFT HOTELS 4006"
+    },
+    {
+      "id": "SYN-B-0293",
+      "date": "2026-06-26",
+      "amount_cents": -90376,
+      "description": "BRIGHTBOARD MEDIA 3626"
+    },
+    {
+      "id": "SYN-B-0294",
+      "date": "2026-06-27",
+      "amount_cents": -5916,
+      "description": "POS OMNIRIDE 5394"
+    },
+    {
+      "id": "SYN-B-0295",
+      "date": "2026-06-27",
+      "amount_cents": -3681,
+      "description": "CORNER CAFE 8626"
+    },
+    {
+      "id": "SYN-B-0296",
+      "date": "2026-06-27",
+      "amount_cents": -230294,
+      "description": "ADSPARK 4483"
+    },
+    {
+      "id": "SYN-B-0297",
+      "date": "2026-06-27",
+      "amount_cents": -177857,
+      "description": "NORTHWIND CLD SVC 3951"
+    },
+    {
+      "id": "SYN-B-0298",
+      "date": "2026-06-27",
+      "amount_cents": -17441,
+      "description": "POS HALCYON FREIGHT 6161"
+    },
+    {
+      "id": "SYN-B-0299",
+      "date": "2026-06-28",
+      "amount_cents": -79694,
+      "description": "ACH HAPPY PET MEDIA 5742"
+    },
+    {
+      "id": "SYN-B-0300",
+      "date": "2026-06-28",
+      "amount_cents": -420555,
+      "description": "JUNIPER VALE 6166"
+    }
+  ]
+}

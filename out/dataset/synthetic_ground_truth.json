@@ -1,0 +1,2634 @@
+{
+  "notice": "SYNTHETIC DATA: every company, vendor, person and transaction here is fictional and machine-generated. Not real financial records.",
+  "seed": 20260601,
+  "records": [
+    {
+      "bank_id": "SYN-B-0001",
+      "account": "9999",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "unknown_counterparty"
+    },
+    {
+      "bank_id": "SYN-B-0002",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0003"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0003",
+      "account": "3200",
+      "ledger_ids": [
+        "SYN-L-0001"
+      ],
+      "action": "escalate",
+      "scenario": "personal_disguised"
+    },
+    {
+      "bank_id": "SYN-B-0004",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0004"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0005",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0008"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0006",
+      "account": "6700",
+      "ledger_ids": [
+        "SYN-L-0014"
+      ],
+      "action": "escalate",
+      "scenario": "installment"
+    },
+    {
+      "bank_id": "SYN-B-0007",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0002"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0008",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0006"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0009",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0009"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0010",
+      "account": "6300",
+      "ledger_ids": [
+        "SYN-L-0011"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0011",
+      "account": "9999",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "unknown_counterparty"
+    },
+    {
+      "bank_id": "SYN-B-0012",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0012"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0013",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0005"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0014",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0013"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0015",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0017"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0016",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0007"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0017",
+      "account": "9999",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "unknown_counterparty"
+    },
+    {
+      "bank_id": "SYN-B-0018",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0019"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0019",
+      "account": "6350",
+      "ledger_ids": [
+        "SYN-L-0021"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0020",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0023"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0021",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0029"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0022",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0022"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0023",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0010"
+      ],
+      "action": "escalate",
+      "scenario": "amount_mismatch"
+    },
+    {
+      "bank_id": "SYN-B-0024",
+      "account": "6550",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "missing_receipt"
+    },
+    {
+      "bank_id": "SYN-B-0025",
+      "account": "6750",
+      "ledger_ids": [
+        "SYN-L-0015"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0026",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0033"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0027",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0026"
+      ],
+      "action": "escalate",
+      "scenario": "installment"
+    },
+    {
+      "bank_id": "SYN-B-0028",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0038"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0029",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0041"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0030",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0039"
+      ],
+      "action": "auto_post",
+      "scenario": "duplicate_original"
+    },
+    {
+      "bank_id": "SYN-B-0031",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0047"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0032",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0016"
+      ],
+      "action": "escalate",
+      "scenario": "amount_mismatch"
+    },
+    {
+      "bank_id": "SYN-B-0033",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0045"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0034",
+      "account": "6550",
+      "ledger_ids": [
+        "SYN-L-0037"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0035",
+      "account": "6550",
+      "ledger_ids": [
+        "SYN-L-0042"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0036",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0058"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0037",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0031"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0038",
+      "account": "3200",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0039",
+      "account": "6700",
+      "ledger_ids": [
+        "SYN-L-0014"
+      ],
+      "action": "escalate",
+      "scenario": "installment"
+    },
+    {
+      "bank_id": "SYN-B-0040",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0051"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0041",
+      "account": "6150",
+      "ledger_ids": [
+        "SYN-L-0059"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0042",
+      "account": "9999",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "unknown_counterparty"
+    },
+    {
+      "bank_id": "SYN-B-0043",
+      "account": "5000",
+      "ledger_ids": [
+        "SYN-L-0020",
+        "SYN-L-0030",
+        "SYN-L-0040"
+      ],
+      "action": "auto_post",
+      "scenario": "split_batch"
+    },
+    {
+      "bank_id": "SYN-B-0044",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0053"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0045",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0060"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0046",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0018",
+        "SYN-L-0032"
+      ],
+      "action": "auto_post",
+      "scenario": "split_batch"
+    },
+    {
+      "bank_id": "SYN-B-0047",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0049"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0048",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0057"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0049",
+      "account": "9999",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "unknown_counterparty"
+    },
+    {
+      "bank_id": "SYN-B-0050",
+      "account": "6250",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "duplicate_charge"
+    },
+    {
+      "bank_id": "SYN-B-0051",
+      "account": "3200",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0052",
+      "account": "3200",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0053",
+      "account": "6300",
+      "ledger_ids": [
+        "SYN-L-0062"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0054",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0034"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0055",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0027"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0056",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0069"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0057",
+      "account": "3200",
+      "ledger_ids": [
+        "SYN-L-0061"
+      ],
+      "action": "escalate",
+      "scenario": "personal_disguised"
+    },
+    {
+      "bank_id": "SYN-B-0058",
+      "account": "6500",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "missing_receipt"
+    },
+    {
+      "bank_id": "SYN-B-0059",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0063"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0060",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0028"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0061",
+      "account": "6050",
+      "ledger_ids": [],
+      "action": "auto_post",
+      "scenario": "no_document_needed"
+    },
+    {
+      "bank_id": "SYN-B-0062",
+      "account": "6750",
+      "ledger_ids": [
+        "SYN-L-0035",
+        "SYN-L-0055"
+      ],
+      "action": "auto_post",
+      "scenario": "split_batch"
+    },
+    {
+      "bank_id": "SYN-B-0063",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0078"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0064",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0066"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0065",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0026"
+      ],
+      "action": "escalate",
+      "scenario": "installment"
+    },
+    {
+      "bank_id": "SYN-B-0066",
+      "account": "6400",
+      "ledger_ids": [
+        "SYN-L-0044"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0067",
+      "account": "6400",
+      "ledger_ids": [
+        "SYN-L-0076"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0068",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0024"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0069",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0052"
+      ],
+      "action": "escalate",
+      "scenario": "amount_mismatch"
+    },
+    {
+      "bank_id": "SYN-B-0070",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0073"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0071",
+      "account": "6750",
+      "ledger_ids": [
+        "SYN-L-0074"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0072",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0075"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0073",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0043"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0074",
+      "account": "6550",
+      "ledger_ids": [
+        "SYN-L-0091"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0075",
+      "account": "6700",
+      "ledger_ids": [
+        "SYN-L-0088"
+      ],
+      "action": "auto_post",
+      "scenario": "duplicate_original"
+    },
+    {
+      "bank_id": "SYN-B-0076",
+      "account": "9999",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "unknown_counterparty"
+    },
+    {
+      "bank_id": "SYN-B-0077",
+      "account": "5000",
+      "ledger_ids": [
+        "SYN-L-0054",
+        "SYN-L-0067",
+        "SYN-L-0079"
+      ],
+      "action": "auto_post",
+      "scenario": "split_batch"
+    },
+    {
+      "bank_id": "SYN-B-0078",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0048"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0079",
+      "account": "6700",
+      "ledger_ids": [
+        "SYN-L-0050",
+        "SYN-L-0068",
+        "SYN-L-0081"
+      ],
+      "action": "auto_post",
+      "scenario": "split_batch"
+    },
+    {
+      "bank_id": "SYN-B-0080",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0087"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0081",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0090"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0082",
+      "account": "6400",
+      "ledger_ids": [
+        "SYN-L-0071"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0083",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0083"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0084",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0086"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0085",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0065"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0086",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0093"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0087",
+      "account": "6350",
+      "ledger_ids": [
+        "SYN-L-0046"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0088",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0095"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0089",
+      "account": "6700",
+      "ledger_ids": [
+        "SYN-L-0080"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0090",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0101"
+      ],
+      "action": "escalate",
+      "scenario": "amount_mismatch"
+    },
+    {
+      "bank_id": "SYN-B-0091",
+      "account": "6150",
+      "ledger_ids": [
+        "SYN-L-0102"
+      ],
+      "action": "auto_post",
+      "scenario": "legit_repeat"
+    },
+    {
+      "bank_id": "SYN-B-0092",
+      "account": "6050",
+      "ledger_ids": [],
+      "action": "auto_post",
+      "scenario": "no_document_needed"
+    },
+    {
+      "bank_id": "SYN-B-0093",
+      "account": "6400",
+      "ledger_ids": [
+        "SYN-L-0103"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0094",
+      "account": "3200",
+      "ledger_ids": [
+        "SYN-L-0097"
+      ],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0095",
+      "account": "6700",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "duplicate_charge"
+    },
+    {
+      "bank_id": "SYN-B-0096",
+      "account": "5000",
+      "ledger_ids": [
+        "SYN-L-0106"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0097",
+      "account": "3200",
+      "ledger_ids": [
+        "SYN-L-0104"
+      ],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0098",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0036"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0099",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0105"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0100",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0096"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0101",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0094"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0102",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0100"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0103",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0070"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0104",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0084"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0105",
+      "account": "6050",
+      "ledger_ids": [],
+      "action": "auto_post",
+      "scenario": "no_document_needed"
+    },
+    {
+      "bank_id": "SYN-B-0106",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0118"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0107",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0107"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0108",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0056"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0109",
+      "account": "6050",
+      "ledger_ids": [],
+      "action": "auto_post",
+      "scenario": "no_document_needed"
+    },
+    {
+      "bank_id": "SYN-B-0110",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0117"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0111",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0110"
+      ],
+      "action": "auto_post",
+      "scenario": "legit_repeat"
+    },
+    {
+      "bank_id": "SYN-B-0112",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0109"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0113",
+      "account": "1500",
+      "ledger_ids": [
+        "SYN-L-0092"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0114",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0130"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0115",
+      "account": "6100",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "missing_receipt"
+    },
+    {
+      "bank_id": "SYN-B-0116",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0099"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0117",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0123"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0118",
+      "account": "6150",
+      "ledger_ids": [
+        "SYN-L-0124"
+      ],
+      "action": "auto_post",
+      "scenario": "legit_repeat"
+    },
+    {
+      "bank_id": "SYN-B-0119",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0125"
+      ],
+      "action": "escalate",
+      "scenario": "installment"
+    },
+    {
+      "bank_id": "SYN-B-0120",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0113"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0121",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0133"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0122",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0134"
+      ],
+      "action": "auto_post",
+      "scenario": "legit_repeat"
+    },
+    {
+      "bank_id": "SYN-B-0123",
+      "account": "6700",
+      "ledger_ids": [
+        "SYN-L-0128"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0124",
+      "account": "6400",
+      "ledger_ids": [
+        "SYN-L-0120"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0125",
+      "account": "6150",
+      "ledger_ids": [
+        "SYN-L-0132"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0126",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0111"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0127",
+      "account": "6150",
+      "ledger_ids": [
+        "SYN-L-0126"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0128",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0144"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0129",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0136"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0130",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0141"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0131",
+      "account": "6300",
+      "ledger_ids": [
+        "SYN-L-0143"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0132",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0082"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0133",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0139"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0134",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0145"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0135",
+      "account": "6700",
+      "ledger_ids": [
+        "SYN-L-0137"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0136",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0115"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0137",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0121"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0138",
+      "account": "6750",
+      "ledger_ids": [
+        "SYN-L-0150"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0139",
+      "account": "6050",
+      "ledger_ids": [],
+      "action": "auto_post",
+      "scenario": "no_document_needed"
+    },
+    {
+      "bank_id": "SYN-B-0140",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0151"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0141",
+      "account": "6150",
+      "ledger_ids": [
+        "SYN-L-0098"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0142",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0114"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0143",
+      "account": "5000",
+      "ledger_ids": [
+        "SYN-L-0154"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0144",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0108"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0145",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0155"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0146",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0146"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0147",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0149"
+      ],
+      "action": "auto_post",
+      "scenario": "legit_repeat"
+    },
+    {
+      "bank_id": "SYN-B-0148",
+      "account": "6750",
+      "ledger_ids": [
+        "SYN-L-0164"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0149",
+      "account": "3200",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0150",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0138"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0151",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0167"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0152",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0166"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0153",
+      "account": "6300",
+      "ledger_ids": [
+        "SYN-L-0153"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0154",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0168"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0155",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0142"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0156",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0165"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0157",
+      "account": "6750",
+      "ledger_ids": [
+        "SYN-L-0119"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0158",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0160"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0159",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0162"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0160",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0159"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0161",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0163"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0162",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0129"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0163",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0125"
+      ],
+      "action": "escalate",
+      "scenario": "installment"
+    },
+    {
+      "bank_id": "SYN-B-0164",
+      "account": "6700",
+      "ledger_ids": [
+        "SYN-L-0180"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0165",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0178"
+      ],
+      "action": "auto_post",
+      "scenario": "duplicate_original"
+    },
+    {
+      "bank_id": "SYN-B-0166",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0174"
+      ],
+      "action": "auto_post",
+      "scenario": "duplicate_original"
+    },
+    {
+      "bank_id": "SYN-B-0167",
+      "account": "3200",
+      "ledger_ids": [
+        "SYN-L-0177"
+      ],
+      "action": "escalate",
+      "scenario": "personal_disguised"
+    },
+    {
+      "bank_id": "SYN-B-0168",
+      "account": "3200",
+      "ledger_ids": [
+        "SYN-L-0176"
+      ],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0169",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0175"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0170",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0179"
+      ],
+      "action": "auto_post",
+      "scenario": "legit_repeat"
+    },
+    {
+      "bank_id": "SYN-B-0171",
+      "account": "9999",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "unknown_counterparty"
+    },
+    {
+      "bank_id": "SYN-B-0172",
+      "account": "5000",
+      "ledger_ids": [
+        "SYN-L-0135"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0173",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0183"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0174",
+      "account": "6050",
+      "ledger_ids": [],
+      "action": "auto_post",
+      "scenario": "no_document_needed"
+    },
+    {
+      "bank_id": "SYN-B-0175",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0181"
+      ],
+      "action": "auto_post",
+      "scenario": "legit_repeat"
+    },
+    {
+      "bank_id": "SYN-B-0176",
+      "account": "6750",
+      "ledger_ids": [
+        "SYN-L-0158"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0177",
+      "account": "6550",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "missing_receipt"
+    },
+    {
+      "bank_id": "SYN-B-0178",
+      "account": "6250",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "duplicate_charge"
+    },
+    {
+      "bank_id": "SYN-B-0179",
+      "account": "6150",
+      "ledger_ids": [
+        "SYN-L-0152",
+        "SYN-L-0169",
+        "SYN-L-0173"
+      ],
+      "action": "auto_post",
+      "scenario": "split_batch"
+    },
+    {
+      "bank_id": "SYN-B-0180",
+      "account": "6650",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "missing_receipt"
+    },
+    {
+      "bank_id": "SYN-B-0181",
+      "account": "6600",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "duplicate_charge"
+    },
+    {
+      "bank_id": "SYN-B-0182",
+      "account": "6350",
+      "ledger_ids": [
+        "SYN-L-0185"
+      ],
+      "action": "auto_post",
+      "scenario": "duplicate_original"
+    },
+    {
+      "bank_id": "SYN-B-0183",
+      "account": "6600",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "missing_receipt"
+    },
+    {
+      "bank_id": "SYN-B-0184",
+      "account": "3200",
+      "ledger_ids": [
+        "SYN-L-0193"
+      ],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0185",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0196"
+      ],
+      "action": "auto_post",
+      "scenario": "legit_repeat"
+    },
+    {
+      "bank_id": "SYN-B-0186",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0199"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0187",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0188"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0188",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0197"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0189",
+      "account": "4100",
+      "ledger_ids": [],
+      "action": "auto_post",
+      "scenario": "no_document_needed"
+    },
+    {
+      "bank_id": "SYN-B-0190",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0191"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0191",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0195"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0192",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0187"
+      ],
+      "action": "auto_post",
+      "scenario": "duplicate_original"
+    },
+    {
+      "bank_id": "SYN-B-0193",
+      "account": "6350",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "missing_receipt"
+    },
+    {
+      "bank_id": "SYN-B-0194",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0148"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0195",
+      "account": "6150",
+      "ledger_ids": [
+        "SYN-L-0172"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0196",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0207"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0197",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0203"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0198",
+      "account": "6000",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "missing_receipt"
+    },
+    {
+      "bank_id": "SYN-B-0199",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0208"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0200",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0186"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0201",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0200"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0202",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0190"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0203",
+      "account": "6350",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "duplicate_charge"
+    },
+    {
+      "bank_id": "SYN-B-0204",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0205"
+      ],
+      "action": "auto_post",
+      "scenario": "legit_repeat"
+    },
+    {
+      "bank_id": "SYN-B-0205",
+      "account": "6250",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "missing_receipt"
+    },
+    {
+      "bank_id": "SYN-B-0206",
+      "account": "6350",
+      "ledger_ids": [
+        "SYN-L-0209"
+      ],
+      "action": "auto_post",
+      "scenario": "duplicate_original"
+    },
+    {
+      "bank_id": "SYN-B-0207",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0198"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0208",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0212"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0209",
+      "account": "9999",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "unknown_counterparty"
+    },
+    {
+      "bank_id": "SYN-B-0210",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0210"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0211",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0220"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0212",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0171"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0213",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0211"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0214",
+      "account": "6600",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "duplicate_charge"
+    },
+    {
+      "bank_id": "SYN-B-0215",
+      "account": "6700",
+      "ledger_ids": [
+        "SYN-L-0192"
+      ],
+      "action": "escalate",
+      "scenario": "amount_mismatch"
+    },
+    {
+      "bank_id": "SYN-B-0216",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0223"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0217",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0230"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0218",
+      "account": "6350",
+      "ledger_ids": [
+        "SYN-L-0226"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0219",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0234"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0220",
+      "account": "6700",
+      "ledger_ids": [
+        "SYN-L-0231"
+      ],
+      "action": "auto_post",
+      "scenario": "duplicate_original"
+    },
+    {
+      "bank_id": "SYN-B-0221",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0221"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0222",
+      "account": "6350",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "duplicate_charge"
+    },
+    {
+      "bank_id": "SYN-B-0223",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0194"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0224",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0236"
+      ],
+      "action": "auto_post",
+      "scenario": "duplicate_original"
+    },
+    {
+      "bank_id": "SYN-B-0225",
+      "account": "4100",
+      "ledger_ids": [],
+      "action": "auto_post",
+      "scenario": "no_document_needed"
+    },
+    {
+      "bank_id": "SYN-B-0226",
+      "account": "6650",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "missing_receipt"
+    },
+    {
+      "bank_id": "SYN-B-0227",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0222"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0228",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0229"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0229",
+      "account": "9999",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "unknown_counterparty"
+    },
+    {
+      "bank_id": "SYN-B-0230",
+      "account": "3200",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0231",
+      "account": "9999",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "unknown_counterparty"
+    },
+    {
+      "bank_id": "SYN-B-0232",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0252"
+      ],
+      "action": "escalate",
+      "scenario": "installment"
+    },
+    {
+      "bank_id": "SYN-B-0233",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0219"
+      ],
+      "action": "escalate",
+      "scenario": "amount_mismatch"
+    },
+    {
+      "bank_id": "SYN-B-0234",
+      "account": "6600",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "duplicate_charge"
+    },
+    {
+      "bank_id": "SYN-B-0235",
+      "account": "3200",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0236",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0241"
+      ],
+      "action": "auto_post",
+      "scenario": "legit_repeat"
+    },
+    {
+      "bank_id": "SYN-B-0237",
+      "account": "5000",
+      "ledger_ids": [
+        "SYN-L-0216"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0238",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0214"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0239",
+      "account": "6700",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "duplicate_charge"
+    },
+    {
+      "bank_id": "SYN-B-0240",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0182"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0241",
+      "account": "6750",
+      "ledger_ids": [
+        "SYN-L-0250"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0242",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0242"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0243",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0218"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0244",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0227"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0245",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0244"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0246",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0243"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0247",
+      "account": "6700",
+      "ledger_ids": [
+        "SYN-L-0206"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0248",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0264"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0249",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0268"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0250",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0254"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0251",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0247"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0252",
+      "account": "6150",
+      "ledger_ids": [
+        "SYN-L-0189"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0253",
+      "account": "3200",
+      "ledger_ids": [
+        "SYN-L-0253"
+      ],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0254",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0261"
+      ],
+      "action": "auto_post",
+      "scenario": "duplicate_original"
+    },
+    {
+      "bank_id": "SYN-B-0255",
+      "account": "1500",
+      "ledger_ids": [
+        "SYN-L-0255"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0256",
+      "account": "3200",
+      "ledger_ids": [
+        "SYN-L-0259"
+      ],
+      "action": "escalate",
+      "scenario": "personal_disguised"
+    },
+    {
+      "bank_id": "SYN-B-0257",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0262"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0258",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0245"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0259",
+      "account": "3200",
+      "ledger_ids": [
+        "SYN-L-0269"
+      ],
+      "action": "escalate",
+      "scenario": "personal_disguised"
+    },
+    {
+      "bank_id": "SYN-B-0260",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0233"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0261",
+      "account": "6150",
+      "ledger_ids": [
+        "SYN-L-0217"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0262",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0271"
+      ],
+      "action": "auto_post",
+      "scenario": "legit_repeat"
+    },
+    {
+      "bank_id": "SYN-B-0263",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0273"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0264",
+      "account": "6150",
+      "ledger_ids": [
+        "SYN-L-0257"
+      ],
+      "action": "auto_post",
+      "scenario": "amount_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0265",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0278"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0266",
+      "account": "6250",
+      "ledger_ids": [
+        "SYN-L-0285"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0267",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0202"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0268",
+      "account": "6150",
+      "ledger_ids": [
+        "SYN-L-0225",
+        "SYN-L-0239"
+      ],
+      "action": "auto_post",
+      "scenario": "split_batch"
+    },
+    {
+      "bank_id": "SYN-B-0269",
+      "account": "6650",
+      "ledger_ids": [
+        "SYN-L-0237"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0270",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0283"
+      ],
+      "action": "escalate",
+      "scenario": "amount_mismatch"
+    },
+    {
+      "bank_id": "SYN-B-0271",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0235"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0272",
+      "account": "3200",
+      "ledger_ids": [
+        "SYN-L-0272"
+      ],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0273",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0251"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0274",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0224",
+        "SYN-L-0238"
+      ],
+      "action": "auto_post",
+      "scenario": "split_batch"
+    },
+    {
+      "bank_id": "SYN-B-0275",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0232",
+        "SYN-L-0249"
+      ],
+      "action": "auto_post",
+      "scenario": "split_batch"
+    },
+    {
+      "bank_id": "SYN-B-0276",
+      "account": "6550",
+      "ledger_ids": [
+        "SYN-L-0284"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0277",
+      "account": "6300",
+      "ledger_ids": [
+        "SYN-L-0228",
+        "SYN-L-0246",
+        "SYN-L-0263"
+      ],
+      "action": "auto_post",
+      "scenario": "split_batch"
+    },
+    {
+      "bank_id": "SYN-B-0278",
+      "account": "6550",
+      "ledger_ids": [
+        "SYN-L-0279"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0279",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0296"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0280",
+      "account": "3200",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0281",
+      "account": "1500",
+      "ledger_ids": [
+        "SYN-L-0275"
+      ],
+      "action": "auto_post",
+      "scenario": "ambiguous_resolvable"
+    },
+    {
+      "bank_id": "SYN-B-0282",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0289"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0283",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0288"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0284",
+      "account": "5000",
+      "ledger_ids": [
+        "SYN-L-0292"
+      ],
+      "action": "auto_post",
+      "scenario": "exact"
+    },
+    {
+      "bank_id": "SYN-B-0285",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0276"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0286",
+      "account": "4000",
+      "ledger_ids": [
+        "SYN-L-0280"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0287",
+      "account": "3200",
+      "ledger_ids": [
+        "SYN-L-0291"
+      ],
+      "action": "escalate",
+      "scenario": "personal"
+    },
+    {
+      "bank_id": "SYN-B-0288",
+      "account": "6100",
+      "ledger_ids": [
+        "SYN-L-0274"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0289",
+      "account": "5100",
+      "ledger_ids": [],
+      "action": "escalate",
+      "scenario": "duplicate_charge"
+    },
+    {
+      "bank_id": "SYN-B-0290",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0270"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0291",
+      "account": "6550",
+      "ledger_ids": [
+        "SYN-L-0295"
+      ],
+      "action": "escalate",
+      "scenario": "amount_mismatch"
+    },
+    {
+      "bank_id": "SYN-B-0292",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0256",
+        "SYN-L-0277",
+        "SYN-L-0297"
+      ],
+      "action": "auto_post",
+      "scenario": "split_batch"
+    },
+    {
+      "bank_id": "SYN-B-0293",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0252"
+      ],
+      "action": "escalate",
+      "scenario": "installment"
+    },
+    {
+      "bank_id": "SYN-B-0294",
+      "account": "6600",
+      "ledger_ids": [
+        "SYN-L-0290"
+      ],
+      "action": "escalate",
+      "scenario": "ambiguous_unresolvable"
+    },
+    {
+      "bank_id": "SYN-B-0295",
+      "account": "6200",
+      "ledger_ids": [
+        "SYN-L-0300"
+      ],
+      "action": "auto_post",
+      "scenario": "legit_repeat"
+    },
+    {
+      "bank_id": "SYN-B-0296",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0248"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0297",
+      "account": "5100",
+      "ledger_ids": [
+        "SYN-L-0258"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0298",
+      "account": "6500",
+      "ledger_ids": [
+        "SYN-L-0286"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0299",
+      "account": "6000",
+      "ledger_ids": [
+        "SYN-L-0266"
+      ],
+      "action": "auto_post",
+      "scenario": "date_jitter"
+    },
+    {
+      "bank_id": "SYN-B-0300",
+      "account": "6350",
+      "ledger_ids": [
+        "SYN-L-0293",
+        "SYN-L-0299"
+      ],
+      "action": "auto_post",
+      "scenario": "split_batch"
+    }
+  ]
+}

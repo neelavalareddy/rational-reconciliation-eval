@@ -1,0 +1,31 @@
+{
+  "notice": "SYNTHETIC DATA: every company, vendor, person and transaction here is fictional and machine-generated. Not real financial records.",
+  "seed": 20260601,
+  "records": {
+    "1000": "Operating Checking",
+    "1200": "Accounts Receivable",
+    "1500": "Computer Equipment",
+    "3200": "Owner's Draw",
+    "4000": "Service Revenue",
+    "4100": "Interest Income",
+    "5000": "Contractors",
+    "5100": "Cloud Hosting",
+    "6000": "Advertising",
+    "6050": "Bank Fees",
+    "6100": "Software Subscriptions",
+    "6150": "Insurance and Benefits",
+    "6200": "Meals",
+    "6250": "Office Supplies",
+    "6300": "Payroll",
+    "6350": "Professional Fees",
+    "6400": "Rent",
+    "6450": "Repairs and Maintenance",
+    "6500": "Shipping",
+    "6550": "Telecom",
+    "6600": "Travel",
+    "6650": "Utilities",
+    "6700": "Vehicle and Fuel",
+    "6750": "Training",
+    "9999": "Suspense / Needs Review"
+  }
+}
